@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-Libro is a library app where users can find, view, and download learning materials (courses, books, articles, research papers). This guide defines the exact steps to produce the UML diagrams for Libro: **use‑case**, **activity**, **state machine**, **sequence**, and **architecture (component)** diagrams. It covers the full scope, the team split, and the conventions everyone must follow. All diagrams are created with **Software Ideas Modeler** and committed as source files plus exported images.
+Libro is a library app where users can find, view, and download learning materials (courses, books, articles, research papers). This guide defines the exact steps to produce the UML diagrams for Libro: **use‑case**, **activity**, **state machine**, **sequence**, **architecture (component)**, and **class** diagrams. It covers the full scope, the team split, and the conventions everyone must follow. All diagrams are created with **Software Ideas Modeler** and committed as source files plus exported images.
 
 ---
 
@@ -16,6 +16,7 @@ Libro is a library app where users can find, view, and download learning materia
 - **In activity diagrams:** use swimlanes only if more than one distinct responsibility area is involved (e.g., User vs. Server). Otherwise use a flat flow.
 - **In state diagrams:** states describe the lifecycle of a single object/entity (e.g., a download, a session).
 - **In architecture diagrams:** show components, interfaces, and dependencies; do not show actors.
+- **In class diagrams:** show domain classes, their attributes, operations, and relationships (association, aggregation, composition, generalization, dependency). Actors are not drawn; a `User` **domain class** may appear if it is a real entity in the model. Do not include UI or controller classes — this is a domain model, not a design class diagram.
 
 ---
 
@@ -48,16 +49,16 @@ Libro is a library app where users can find, view, and download learning materia
 
 ## 4. Team Work Split and File Ownership
 
-Work is divided into four feature areas. Each member owns **five diagrams** (one of each type), **two flow‑of‑events documents**, and **one traceability file**. No member edits another member’s source files.
+Work is divided into four feature areas. Each member owns **six diagrams** (one of each type), **two flow‑of‑events documents**, and **one traceability file**. No member edits another member’s source files.
 
-| Member | Feature area | Use‑case diagram | Activity diagram | State diagram | Sequence diagram | Architecture diagram | Flow‑of‑events files | Traceability file |
-|--------|--------------|------------------|------------------|---------------|-------------------|----------------------|----------------------|-------------------|
-| **M1** | Authentication & onboarding | `diagrams/use-cases/M1-auth-usecase.*` | `diagrams/activities/M1-signin-activity.*` | `diagrams/states/M1-auth-state.*` | `diagrams/sequences/M1-login-sequence.*` | `diagrams/architecture/M1-auth-architecture.*` | `flows/M1-login-flow.md`<br>`flows/M1-signup-summary.md` | `traceability/M1-trace.md` |
-| **M2** | Discovery & viewing | `diagrams/use-cases/M2-discovery-usecase.*` | `diagrams/activities/M2-search-activity.*` | `diagrams/states/M2-browsing-state.*` | `diagrams/sequences/M2-search-sequence.*` | `diagrams/architecture/M2-discovery-architecture.*` | `flows/M2-search-flow.md`<br>`flows/M2-bookmark-summary.md` | `traceability/M2-trace.md` |
-| **M3** | Download & material actions | `diagrams/use-cases/M3-download-usecase.*` | `diagrams/activities/M3-download-activity.*` | `diagrams/states/M3-download-state.*` | `diagrams/sequences/M3-download-sequence.*` | `diagrams/architecture/M3-download-architecture.*` | `flows/M3-download-flow.md`<br>`flows/M3-delete-download-summary.md` | `traceability/M3-trace.md` |
-| **M4** | Profile & accounts | `diagrams/use-cases/M4-profile-usecase.*` | `diagrams/activities/M4-switch-account-activity.*` | `diagrams/states/M4-account-state.*` | `diagrams/sequences/M4-switch-account-sequence.*` | `diagrams/architecture/M4-profile-architecture.*` | `flows/M4-switch-account-flow.md`<br>`flows/M4-add-account-summary.md` | `traceability/M4-trace.md` |
+| Member | Feature area | Use‑case diagram | Activity diagram | State diagram | Sequence diagram | Architecture diagram | Class diagram | Flow‑of‑events files | Traceability file |
+|--------|--------------|------------------|------------------|---------------|-------------------|----------------------|----------------------|----------------------|-------------------|
+| **M1** | Authentication & onboarding | `diagrams/use-cases/M1-auth-usecase.*` | `diagrams/activities/M1-signin-activity.*` | `diagrams/states/M1-auth-state.*` | `diagrams/sequences/M1-login-sequence.*` | `diagrams/architecture/M1-auth-architecture.*` | `diagrams/classes/M1-auth-class.*` | `flows/M1-login-flow.md`<br>`flows/M1-signup-summary.md` | `traceability/M1-trace.md` |
+| **M2** | Discovery & viewing | `diagrams/use-cases/M2-discovery-usecase.*` | `diagrams/activities/M2-search-activity.*` | `diagrams/states/M2-browsing-state.*` | `diagrams/sequences/M2-search-sequence.*` | `diagrams/architecture/M2-discovery-architecture.*` | `diagrams/classes/M2-discovery-class.*` | `flows/M2-search-flow.md`<br>`flows/M2-bookmark-summary.md` | `traceability/M2-trace.md` |
+| **M3** | Download & material actions | `diagrams/use-cases/M3-download-usecase.*` | `diagrams/activities/M3-download-activity.*` | `diagrams/states/M3-download-state.*` | `diagrams/sequences/M3-download-sequence.*` | `diagrams/architecture/M3-download-architecture.*` | `diagrams/classes/M3-download-class.*` | `flows/M3-download-flow.md`<br>`flows/M3-delete-download-summary.md` | `traceability/M3-trace.md` |
+| **M4** | Profile & accounts | `diagrams/use-cases/M4-profile-usecase.*` | `diagrams/activities/M4-switch-account-activity.*` | `diagrams/states/M4-account-state.*` | `diagrams/sequences/M4-switch-account-sequence.*` | `diagrams/architecture/M4-profile-architecture.*` | `diagrams/classes/M4-profile-class.*` | `flows/M4-switch-account-flow.md`<br>`flows/M4-add-account-summary.md` | `traceability/M4-trace.md` |
 
-**Integration lead:** M1. M1 assembles the final report after all branches are merged, creates the **overall system architecture diagram** (`diagrams/architecture/system-architecture.*`), and merges traceability rows. M1 does not rewrite other members’ diagram source files.
+**Integration lead:** M1. M1 assembles the final report after all branches are merged, creates the **overall system architecture diagram** (`diagrams/architecture/system-architecture.*`) and the **overall system class diagram** (`diagrams/classes/system-class.*`), and merges traceability rows. M1 does not rewrite other members’ diagram source files.
 
 ---
 
@@ -65,18 +66,19 @@ Work is divided into four feature areas. Each member owns **five diagrams** (one
 
 Follow these rules to avoid merge conflicts and lost work:
 
-1. **One owner per file.** Only the assigned member edits their use‑case, activity, state, sequence, and architecture sources, exported images, and flow‑of‑events files.
+1. **One owner per file.** Only the assigned member edits their use‑case, activity, state, sequence, architecture, and class diagram sources, exported images, and flow‑of‑events files.
 2. **Work on separate branches:**
    - `m1-auth`
    - `m2-discovery`
    - `m3-download`
    - `m4-profile`
-3. **Never edit another member’s diagram source.** Request changes through pull‑request comments.
-4. **Shared files** (`README.md`, `common-conventions.md`, final report index, `system-architecture.*`) are edited only by M1 after review.
+3. **Never edit another member’s diagram source.** This includes use‑case, activity, state, sequence, architecture, and class sources. Request changes through pull‑request comments.
+4. **Shared files** (`README.md`, `common-conventions.md`, final report index, `system-architecture.*`, `system-class.*`) are edited only by M1 after review.
 5. **Export images** with the same base filename as the source (e.g., `M1-auth-usecase.png`).
 6. **Link to files** in the final report instead of copy‑pasting diagram content — one source of truth.
 7. **Traceability is split by member.** Each member writes their own traceability file; M1 merges the rows.
-8. **New diagram folders:** create `diagrams/activities/`, `diagrams/states/`, and `diagrams/architecture/` in your branch if they do not exist. M1 resolves any duplicate folder creation during integration.
+8. **New diagram folders:** create `diagrams/activities/`, `diagrams/states/`, `diagrams/architecture/`, and `diagrams/classes/` in your branch if they do not exist. M1 resolves any duplicate folder creation during integration.
+9. **Class diagram sources live in `diagrams/classes/`.** Each member commits only their own class diagram source and export.
 
 ---
 
@@ -147,6 +149,32 @@ Each architecture diagram must contain:
 - **No actors** in architecture diagrams — actors belong in use‑case and sequence diagrams.
 - **No classes or methods** — this is a component‑level view, not a class diagram.
 - **One diagram per module** (member‑owned) plus one **overall system architecture** (M1‑owned). The overall diagram must reuse the same component names as the module diagrams.
+
+### 6.6 Class Diagram Rules
+
+Each class diagram must contain:
+
+- **Classes** as rectangles with up to three compartments: **class name**, **attributes**, **operations**. Class names are nouns in PascalCase (e.g., `Material`, `DownloadService`).
+- **Attributes** with visibility marker and type: `- materialId : UUID`, `- title : String`. Use `-` private, `+` public, `#` protected. Omit visibility only if it adds noise for all attributes.
+- **Operations** with signature: `+ search(query : SearchQuery) : List<Material>`. Include return types.
+- **Relationships** drawn with correct notation and direction:
+
+| Relationship | Notation | Direction / Notes |
+|--------------|----------|-------------------|
+| Association | Solid line, optional multiplicities | Both ends; name it when the role is unclear |
+| Aggregation | Hollow diamond on the whole | Whole ◇— part |
+| Composition | Filled diamond on the whole | Whole ◆— part (lifetime-bound) |
+| Generalization | Solid line with hollow triangle | Subclass → superclass |
+| Dependency | Dashed arrow | Dependent → dependency |
+| Realization | Dashed line with hollow triangle | Implementer → interface |
+
+- **Multiplicities** on both ends where meaningful (e.g., `1`, `0..1`, `*`, `1..*`).
+- **Enumerations** as a class box with `«enumeration»` stereotype, or as a note attached to the attribute that uses it.
+- **Interfaces** as a class box with `«interface»` stereotype when they appear as types (e.g., `IAuth`).
+- **Domain classes only.** No UI, controller, or view classes. No actors. No methods that merely mirror getters/setters unless they carry domain meaning.
+- **Cross‑module classes** are referenced by name only. If a class is owned by another member (e.g., M2 references `User`), draw the class box with the name and a short `«external»` note, but do not redefine its attributes/operations. The **overall system class diagram** (M1) is where the full picture is reconciled.
+- **Consistent naming across diagrams.** Class names in module class diagrams must match those used in the overall system class diagram and in the architecture diagrams (services are classes too — `AuthService`, `SearchService`, `DownloadService`, `AccountService`).
+- **Keep it readable.** One diagram per module, roughly 5–9 classes. Split into a second diagram if it grows beyond that.
 
 ---
 
@@ -242,7 +270,26 @@ Draw the auth module components:
 
 Export as `M1-auth-architecture.png`.
 
-#### Step 6: Flow‑of‑events documents
+#### Step 6: Class diagram `M1-auth-class`
+
+Draw the domain model for authentication. Classes:
+
+- `User` — `- userId : UUID`, `- email : String`, `- passwordHash : String`, `- preferredTopics : List<PreferredTopic>`; `+ signIn(email, password)`, `+ signUp(...)`.
+- `Credentials` — `- email : String`, `- password : String`.
+- `Session` — `- sessionId : UUID`, `- userId : UUID`, `- createdAt : DateTime`, `- expiresAt : DateTime`; `+ isExpired() : Boolean`, `+ createSession()`.
+- `PreferredTopic` — `- topicId : UUID`, `- name : String`.
+- `AuthService` — `+ signIn(c : Credentials) : Session`, `+ signUp(...) : User`, `+ validateCredentials(c : Credentials) : Boolean`.
+
+Relationships:
+
+- `User` **1** — **0..1** `Session` (association).
+- `User` **1** — **\*** `PreferredTopic` (aggregation).
+- `AuthService` **depends on** `User`, `Session`, `Credentials`.
+- `AuthService` **realizes** `«interface» IAuth` (from Step 5 architecture).
+
+Export as `M1-auth-class.png`.
+
+#### Step 7: Flow‑of‑events documents
 
 Create `flows/M1-login-flow.md` using the template in Section 9. Include:
 
@@ -254,7 +301,7 @@ Create `flows/M1-login-flow.md` using the template in Section 9. Include:
 
 Create `flows/M1-signup-summary.md` with main and exceptional flow for `Sign Up`.
 
-#### Step 7: Traceability file `traceability/M1-trace.md`
+#### Step 8: Traceability file `traceability/M1-trace.md`
 
 Add rows for `Sign In`, `Sign Up`, `Select Preferred Topics` using the columns in Section 10.
 
@@ -347,7 +394,28 @@ Draw the discovery module components:
 
 Export as `M2-discovery-architecture.png`.
 
-#### Step 6: Flow‑of‑events documents
+#### Step 6: Class diagram `M2-discovery-class`
+
+Draw the domain model for discovery. Classes:
+
+- `Material` — `- materialId : UUID`, `- title : String`, `- type : MaterialType`, `- author : String`, `- downloadCount : Int`, `- averageRating : Double`; `+ getDetails()`.
+- `MaterialType` — `«enumeration»` `COURSE, BOOK, ARTICLE, RESEARCH_PAPER`.
+- `SearchQuery` — `- keyword : String`, `- filters : List<Filter>`.
+- `Filter` — `- field : String`, `- value : String`.
+- `Bookmark` — `- bookmarkId : UUID`, `- userId : UUID`, `- materialId : UUID`, `- createdAt : DateTime`.
+- `SearchService` — `+ search(q : SearchQuery) : List<Material>`, `+ filter(...) : List<Material>`.
+
+Relationships:
+
+- `SearchQuery` **1** — **\*** `Filter` (composition — filters belong to the query).
+- `SearchService` **depends on** `Material`, `SearchQuery`.
+- `SearchService` **realizes** `«interface» ISearch`.
+- `User` (from M1) **1** — **\*** `Bookmark` — reference only; annotate `User` with `«external»`.
+- `Material` **1** — **\*** `Bookmark`.
+
+Export as `M2-discovery-class.png`.
+
+#### Step 7: Flow‑of‑events documents
 
 Create `flows/M2-search-flow.md` using the template. Include:
 
@@ -357,7 +425,7 @@ Create `flows/M2-search-flow.md` using the template. Include:
 
 Create `flows/M2-bookmark-summary.md` for `Bookmark Material`.
 
-#### Step 7: Traceability file `traceability/M2-trace.md`
+#### Step 8: Traceability file `traceability/M2-trace.md`
 
 Add rows for `Search Material`, `Filter Material`, `View Material`, `Bookmark Material`.
 
@@ -457,7 +525,28 @@ Draw the download module components:
 
 Export as `M3-download-architecture.png`.
 
-#### Step 6: Flow‑of‑events documents
+#### Step 6: Class diagram `M3-download-class`
+
+Draw the domain model for downloads and ratings. Classes:
+
+- `Download` — `- downloadId : UUID`, `- materialId : UUID`, `- userId : UUID`, `- status : DownloadStatus`, `- progress : Int`, `- filePath : String`, `- startedAt : DateTime`, `- completedAt : DateTime`; `+ start()`, `+ cancel()`, `+ delete()`.
+- `DownloadStatus` — `«enumeration»` `NOT_DOWNLOADED, DOWNLOADING, DOWNLOADED, ERROR, DELETED`.
+- `Rating` — `- ratingId : UUID`, `- userId : UUID`, `- materialId : UUID`, `- score : Int`, `- comment : String`.
+- `DownloadService` — `+ requestUrl(materialId) : String`, `+ saveFile(url) : Download`, `+ updateStatus(d, status)`, `+ delete(d)`.
+
+Relationships:
+
+- `Download` **1** — **1** `DownloadStatus`.
+- `Download` **\*** — **1** `Material` (`Material` referenced from M2, annotate `«external»`).
+- `User` (from M1) **1** — **\*** `Download` (`User` annotate `«external»`).
+- `User` **1** — **\*** `Rating`.
+- `Rating` **\*** — **1** `Material`.
+- `DownloadService` **depends on** `Download`, `DownloadStatus`.
+- `DownloadService` **realizes** `«interface» IDownload`.
+
+Export as `M3-download-class.png`.
+
+#### Step 7: Flow‑of‑events documents
 
 Create `flows/M3-download-flow.md` using the template. Include:
 
@@ -467,7 +556,7 @@ Create `flows/M3-download-flow.md` using the template. Include:
 
 Create `flows/M3-delete-download-summary.md` for `Delete Download`.
 
-#### Step 7: Traceability file `traceability/M3-trace.md`
+#### Step 8: Traceability file `traceability/M3-trace.md`
 
 Add rows for `Download Material`, `Rate Material`, `View Downloads`, `Delete Download`.
 
@@ -568,7 +657,26 @@ Draw the profile module components:
 
 Export as `M4-profile-architecture.png`.
 
-#### Step 6: Flow‑of‑events documents
+#### Step 6: Class diagram `M4-profile-class`
+
+Draw the domain model for accounts. Classes:
+
+- `Account` — `- accountId : UUID`, `- email : String`, `- displayName : String`, `- isActive : Boolean`; `+ switchTo()`, `+ remove()`, `+ editProfile()`.
+- `AccountProfile` — `- displayName : String`, `- avatarUrl : String`, `- bio : String`.
+- `AccountList` — `- accounts : List<Account>`; `+ add(a)`, `+ remove(a)`, `+ getActive() : Account`.
+- `AccountService` — `+ switchAccount(id : UUID) : Account`, `+ addAccount(...)`, `+ removeAccount(id)`, `+ editProfile(id, profile)`.
+
+Relationships:
+
+- `AccountList` **1** — **\*** `Account` (aggregation — the list holds accounts that can outlive it).
+- `Account` **1** — **1** `AccountProfile` (composition — profile is destroyed with the account).
+- `Account` **1** — **0..1** `Session` (`Session` from M1, annotate `«external»`).
+- `AccountService` **depends on** `Account`, `AccountList`.
+- `AccountService` **realizes** `«interface» IAccount`.
+
+Export as `M4-profile-class.png`.
+
+#### Step 7: Flow‑of‑events documents
 
 Create `flows/M4-switch-account-flow.md` using the template. Include:
 
@@ -578,13 +686,13 @@ Create `flows/M4-switch-account-flow.md` using the template. Include:
 
 Create `flows/M4-add-account-summary.md` for `Add Account`.
 
-#### Step 7: Traceability file `traceability/M4-trace.md`
+#### Step 8: Traceability file `traceability/M4-trace.md`
 
 Add rows for `Edit Profile`, `Switch Account`, `Add Account`, `Remove Account`.
 
 ---
 
-### Integration Lead (M1) — Overall System Architecture
+### Integration Lead (M1) — Overall System Architecture and Class Diagram
 
 After all branches are merged, M1 creates `diagrams/architecture/system-architecture.*` showing:
 
@@ -601,6 +709,16 @@ After all branches are merged, M1 creates `diagrams/architecture/system-architec
 - No actors, no classes, no methods beyond interface names.
 
 Export as `system-architecture.png`.
+
+M1 also creates `diagrams/classes/system-class.*` — the **overall system class diagram**. It must:
+
+- Reuse the **exact class names** from the four module class diagrams (`User`, `Session`, `Credentials`, `PreferredTopic`, `Material`, `MaterialType`, `SearchQuery`, `Filter`, `Bookmark`, `Download`, `DownloadStatus`, `Rating`, `Account`, `AccountProfile`, `AccountList`, plus the four service classes `AuthService`, `SearchService`, `DownloadService`, `AccountService`).
+- Show **cross‑module associations** explicitly: `User` — `Bookmark`, `User` — `Download`, `User` — `Rating`, `User` — `Account`, `Download` — `Material`, `Rating` — `Material`, `Session` — `Account`.
+- Show `«interface» IAuth`, `ISearch`, `IDownload`, `IAccount` as realized by the four services.
+- Omit attributes/operations that are purely internal to one member’s module view — the overall diagram is a **connective overview**, not a repeat of every attribute. Keep one copy of each class.
+- Contain **no actors, no UI/controller classes, no private implementation helpers**.
+
+Export as `system-class.png`.
 
 ---
 
@@ -674,6 +792,21 @@ Every architecture diagram must have:
 - [ ] No actors, no classes, no methods (interface names only)
 - [ ] Readable layout and exported image
 
+### 8.6 Class Diagram Checklist
+
+Every class diagram must have:
+
+- [ ] Classes as rectangles with **name**, **attributes**, **operations** compartments
+- [ ] Attributes typed and visibility-marked (`- materialId : UUID`)
+- [ ] Operations with return types where meaningful
+- [ ] Correct relationship notation: association, aggregation (hollow diamond), composition (filled diamond), generalization (hollow triangle), dependency (dashed arrow), realization (dashed + hollow triangle)
+- [ ] Multiplicities on both ends where meaningful
+- [ ] Enumerations and interfaces shown with `«enumeration»` / `«interface»` stereotypes
+- [ ] No actors, no UI classes, no controllers
+- [ ] Cross‑module classes annotated `«external»` (module diagrams only)
+- [ ] Class names consistent with the overall system class diagram and architecture component names
+- [ ] Readable layout (roughly 5–9 classes per module diagram) and exported image
+
 ---
 
 ## 9. Flow‑of‑Events Template
@@ -710,10 +843,10 @@ Each flow file must use this structure:
 
 Each member fills their own file (`traceability/M1-trace.md`, etc.) using these columns:
 
-| README use case | Owner | Use‑case diagram | Activity diagram | State diagram | Sequence diagram | Architecture diagram | Flow file | Notes |
-|-----------------|-------|------------------|------------------|---------------|-------------------|----------------------|-----------|-------|
+| README use case | Owner | Use‑case diagram | Activity diagram | State diagram | Sequence diagram | Architecture diagram | Class diagram | Flow file | Notes |
+|-----------------|-------|------------------|------------------|---------------|-------------------|----------------------|---------------|-----------|-------|
 
-M1 merges these rows into the final report.
+Each member fills the `Class diagram` cell with the path to their module class diagram (e.g., `diagrams/classes/M1-auth-class.*`). When a use case maps to a class **operation** rather than an entity, note it in the `Notes` column. M1 merges these rows into the final report.
 
 ---
 
@@ -726,8 +859,9 @@ Each member’s work is done when:
 - [ ] State diagram source and exported image are committed
 - [ ] Sequence diagram source and exported image are committed
 - [ ] Architecture diagram source and exported image are committed
+- [ ] Class diagram source and exported image are committed
 - [ ] Flow‑of‑events files are complete
-- [ ] Traceability rows are complete
+- [ ] Traceability rows are complete (including the Class diagram column)
 - [ ] No shared file was edited outside ownership
 - [ ] Review partner approved the pull request
 
@@ -741,10 +875,11 @@ Each member’s work is done when:
 **Final integration (M1):**
 
 - Create the **overall system architecture diagram** (`diagrams/architecture/system-architecture.*`) reusing module component names.
+- Create the **overall system class diagram** (`diagrams/classes/system-class.*`) reusing module class names and showing cross‑module associations.
 - Create a final report index linking all diagrams and flow files.
 - Merge traceability rows into a single matrix.
 - Do not rewrite other members’ diagram source files.
-- Submit the complete package: **4 use‑case diagrams, 4 activity diagrams, 4 state diagrams, 4 sequence diagrams, 4 module architecture diagrams, 1 overall system architecture diagram, 8 flow‑of‑events documents, and the merged traceability matrix.**
+- Submit the complete package: **4 use‑case diagrams, 4 activity diagrams, 4 state diagrams, 4 sequence diagrams, 4 module architecture diagrams, 4 module class diagrams, 1 overall system architecture diagram, 1 overall system class diagram, 8 flow‑of‑events documents, and the merged traceability matrix.**
 
 ---
 
@@ -778,6 +913,12 @@ diagrams/
     M3-download-architecture.*
     M4-profile-architecture.*
     system-architecture.*        (M1 integration)
+  classes/
+    M1-auth-class.*
+    M2-discovery-class.*
+    M3-download-class.*
+    M4-profile-class.*
+    system-class.*               (M1 integration)
 flows/
   M1-login-flow.md
   M1-signup-summary.md
