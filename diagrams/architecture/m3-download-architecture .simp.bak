@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="15.21" multi-file="no" uid="simp6dee39e373544b5ba7313da2b9b85ab1" creation-date="12/07/2026 16:19:37">
+  <meta>
+    <name>m3-download-architecture </name>
+    <authors>Mohamed Hossam</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="frame" type="Frame" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type stereotype="component" type-id="component" type="Component" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type="Unknown" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface" type="Provided Interface End" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="frame" type="Frame" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="block-connector" type="Block Connector" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="component" type="Component" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>18</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface" type="Provided Interface End" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-provided-interface-connector" type="Provided Interface Connector" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="dependency" type="Dependency" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlDeploymentDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlComponentDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>4</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-92dc845486a944b6bc4f1d9b28e05260" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name>Mohamed</first-name>
+        <last-name>Hossam</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-e79097aa63a14083ad690b8eecb2b73d" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types />
+    </custom-types>
+  </types>
+  <items>
+    <item id="1d763d961f6947ea8a7d703996088769" cid="IFC002" type="uml-interface" name="Interface2" owner="b1a7b884ce534467aa7f8e95fce45d52" creator="" creation-date="12/07/2026 16:33:03">
+      <interface />
+    </item>
+    <item id="79b8c5147ef34006a9ba7c6e3c718b10" cid="ELEM002" type="uml-provided-interface-connector" creator="" creation-date="12/07/2026 16:33:03" from="279b96df9c2a4ddaaeecb3eee84aee8e" to="1d763d961f6947ea8a7d703996088769" />
+  </items>
+  <models>
+    <model id="p4591735982f848aaa7c4c7395dbf7e72_708718790" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author>Mohamed Hossam</author>
+        </authors>
+        <description />
+        <creation-date>12/07/2026 16:20:49</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-deployment" id="p342e6d5f771b4da5b951c3dba56d36d5_142026051" name="DeploymentDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Mohamed Hossam</author>
+          </authors>
+          <description />
+          <creation-date>12/07/2026 16:20:49</creation-date>
+          <change-date>12/07/2026 16:20:49</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="7fa1833849c14cfba40c08799ec1fd1e" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="uml-component" id="p68c33949105b48d1afd197da79c7ef21_834660874" name="M3-download-architecture" order-index="2" overview-order-index="0" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-388,38" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Mohamed Hossam</author>
+          </authors>
+          <description />
+          <creation-date>12/07/2026 16:21:45</creation-date>
+          <change-date>12/07/2026 16:40:00</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="fa78999fd7014c64abf9af69eb2b1878" cid="CPT003" type="component" name="Database" owner="ac3dc1ff077a4e97b9f985880cab0f7e" creator="" creation-date="12/07/2026 16:26:59">
+            <stereotypes>
+              <stereotype name="component" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="fa78999fd7014c64abf9af69eb2b1878_component_c" type="component" creation-date="12/07/2026 16:26:59" ref="" />
+            </stereotype-instances>
+            <component />
+          </item>
+          <item id="074b75e812bd457e8163ca8a05d0ee0f" cid="CPT005" type="component" name="Server" creator="" creation-date="12/07/2026 16:35:41">
+            <stereotypes>
+              <stereotype name="component" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="074b75e812bd457e8163ca8a05d0ee0f_component_c" type="component" creation-date="12/07/2026 16:35:41" ref="" />
+            </stereotype-instances>
+            <component />
+          </item>
+          <item id="0c214fa35bce4ba6b1b20f996475e91f" cid="CPT004" type="component" name="LocalStorage " owner="ac3dc1ff077a4e97b9f985880cab0f7e" creator="" creation-date="12/07/2026 16:34:52">
+            <stereotypes>
+              <stereotype name="component" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="0c214fa35bce4ba6b1b20f996475e91f_component_c" type="component" creation-date="12/07/2026 16:34:52" ref="" />
+            </stereotype-instances>
+            <component />
+          </item>
+          <item id="a3b1da80e0a941489427cec776e35aa1" cid="I001" type="uml-interface-classifier" name="IDownload " owner="b1a7b884ce534467aa7f8e95fce45d52" creator="" creation-date="12/07/2026 16:30:36">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="a3b1da80e0a941489427cec776e35aa1_interface_c" type="interface" creation-date="12/07/2026 16:30:36" ref="" />
+            </stereotype-instances>
+            <owned-items />
+            <operations>
+              <operation id="oc484723d208644c596048856c8437a54725" cid="OP001" name="requestUrl" creation-date="12/07/2026 16:31:52" type="" type-id="" visibility="public" />
+              <operation id="o9e92600330e64c65ae41cca4e7f7f2b7624" cid="OP002" name="saveFile" creation-date="12/07/2026 16:32:06" type="" type-id="" visibility="public" />
+              <operation id="o9af9c064ceab44649df4a6f96a1c24d0346" cid="OP003" name="updateStatus" creation-date="12/07/2026 16:32:13" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="6ad87c06feb248659a25717d4b200836" cid="ELEM015" type="universal-connector" creator="" creation-date="12/07/2026 16:33:28" from="a3b1da80e0a941489427cec776e35aa1" to="1d763d961f6947ea8a7d703996088769">
+            <connector />
+          </item>
+          <item id="b1a7b884ce534467aa7f8e95fce45d52" cid="ELEM002" type="frame" name="Business logic " creator="" creation-date="12/07/2026 16:23:48">
+            <owned-items />
+            <frame />
+          </item>
+          <item id="33a942be3d984c9688ccc3df26665090" cid="DEP001" type="dependency" creator="" creation-date="12/07/2026 16:36:31" from="70eac12e5e8840538c08639ebea0483b" to="279b96df9c2a4ddaaeecb3eee84aee8e" visibility="package" />
+          <item id="84441804ab864978abfa849dbd173208" cid="DEP002" type="dependency" creator="" creation-date="12/07/2026 16:37:12" from="279b96df9c2a4ddaaeecb3eee84aee8e" to="074b75e812bd457e8163ca8a05d0ee0f" visibility="package" />
+          <item id="279b96df9c2a4ddaaeecb3eee84aee8e" cid="CPT002" type="component" name="DownloadService" owner="b1a7b884ce534467aa7f8e95fce45d52" creator="" creation-date="12/07/2026 16:26:22">
+            <stereotypes>
+              <stereotype name="component" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="279b96df9c2a4ddaaeecb3eee84aee8e_component_c" type="component" creation-date="12/07/2026 16:26:22" ref="" />
+            </stereotype-instances>
+            <component />
+          </item>
+          <item id="ac3dc1ff077a4e97b9f985880cab0f7e" cid="ELEM003" type="frame" name="Data" creator="" creation-date="12/07/2026 16:24:11">
+            <owned-items />
+            <frame />
+          </item>
+          <item id="5c682d22f610498c9986755886b2f03c" cid="ELEM001" type="frame" name="Presentation" creator="" creation-date="12/07/2026 16:23:29">
+            <owned-items />
+            <frame />
+          </item>
+          <item id="5f6b282ce40648ad9e5ae7b62e0d49ae" cid="DEP003" type="dependency" creator="" creation-date="12/07/2026 16:37:29" from="279b96df9c2a4ddaaeecb3eee84aee8e" to="0c214fa35bce4ba6b1b20f996475e91f" visibility="package" />
+          <item id="70eac12e5e8840538c08639ebea0483b" cid="CPT001" type="component" name="AppUI" owner="5c682d22f610498c9986755886b2f03c" creator="" creation-date="12/07/2026 16:25:26">
+            <stereotypes>
+              <stereotype name="component" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="70eac12e5e8840538c08639ebea0483b_component_c" type="component" creation-date="12/07/2026 16:25:26" ref="" />
+            </stereotype-instances>
+            <component />
+          </item>
+        </abstract-items>
+        <layer id="f9cb257c727a4c8093b5e66b766a4708" name="Default" visible="true" enabled="true" locked="false">
+          <item id="5c682d22f610498c9986755886b2f03c" iid="b6665974d96c4d7aa890f14ce1766eb6" creation-date="12/07/2026 16:23:29" order-index="0" type="entity">
+            <layout ax="22" ay="24" awidth="300" aheight="303" x="22" y="24" width="300" height="303" expanded="22,24,300,303" collapsed="0,0,0,0" />
+          </item>
+          <item id="b1a7b884ce534467aa7f8e95fce45d52" iid="f75624a271ec4e82b854ac41a559bd93" creation-date="12/07/2026 16:23:48" order-index="1" type="entity">
+            <layout ax="370" ay="224" awidth="300" aheight="489" x="370" y="224" width="300" height="489" expanded="370,224,300,489" collapsed="0,0,0,0" />
+          </item>
+          <item id="a3b1da80e0a941489427cec776e35aa1" iid="71d47baed0114bc4a6687ddccc584577" container="b1a7b884ce534467aa7f8e95fce45d52" container-iid="f75624a271ec4e82b854ac41a559bd93" creation-date="12/07/2026 16:30:36" order-index="6" type="entity">
+            <layout ax="450" ay="264" awidth="140" aheight="160" x="450" y="264" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="279b96df9c2a4ddaaeecb3eee84aee8e" iid="3860cc97ce514584aeb2f2b1ab36d11b" container="b1a7b884ce534467aa7f8e95fce45d52" container-iid="f75624a271ec4e82b854ac41a559bd93" show-fields="false" creation-date="12/07/2026 16:26:22" order-index="4" type="entity">
+            <layout ax="450" ay="525.5" awidth="140" aheight="160" x="450" y="525.5" width="140" height="160" expanded="450,525.5,140,160" collapsed="0,0,0,0" />
+          </item>
+          <item id="70eac12e5e8840538c08639ebea0483b" iid="9618f464cc53461bbb9acdbc6b1da7e5" container="5c682d22f610498c9986755886b2f03c" container-iid="b6665974d96c4d7aa890f14ce1766eb6" show-fields="false" creation-date="12/07/2026 16:25:26" order-index="3" type="entity">
+            <layout ax="102" ay="64" awidth="140" aheight="160" x="102" y="64" width="140" height="160" expanded="102,64,140,160" collapsed="0,0,0,0" />
+          </item>
+          <item id="ac3dc1ff077a4e97b9f985880cab0f7e" iid="5cfef8d3bbca4e1da5b60fdb67dfb363" creation-date="12/07/2026 16:24:11" order-index="2" type="entity">
+            <layout ax="370" ay="724" awidth="677" aheight="363" x="370" y="724" width="677" height="363" expanded="370,724,677,363" collapsed="0,0,0,0" />
+          </item>
+          <item id="0c214fa35bce4ba6b1b20f996475e91f" iid="a3e22b84df74490ea9ec79172cbfd0ea" container="ac3dc1ff077a4e97b9f985880cab0f7e" container-iid="5cfef8d3bbca4e1da5b60fdb67dfb363" show-fields="false" creation-date="12/07/2026 16:34:52" order-index="10" type="entity">
+            <layout ax="450" ay="809" awidth="140" aheight="160" x="450" y="809" width="140" height="160" expanded="450,809,140,160" collapsed="0,0,0,0" />
+          </item>
+          <item id="074b75e812bd457e8163ca8a05d0ee0f" iid="b04aaf228d74443380870c2320ba22c9" show-fields="false" creation-date="12/07/2026 16:35:41" order-index="11" type="entity">
+            <layout ax="813" ay="525.5" awidth="140" aheight="160" x="813" y="525.5" width="140" height="160" expanded="813,525.5,140,160" collapsed="0,0,0,0" />
+          </item>
+          <item id="fa78999fd7014c64abf9af69eb2b1878" iid="0aa6be2bdd6f4b4297e6f86e833106aa" container="ac3dc1ff077a4e97b9f985880cab0f7e" container-iid="5cfef8d3bbca4e1da5b60fdb67dfb363" show-fields="false" creation-date="12/07/2026 16:26:59" order-index="5" type="entity">
+            <layout ax="813" ay="809" awidth="140" aheight="160" x="813" y="809" width="140" height="160" expanded="813,809,140,160" collapsed="0,0,0,0" />
+          </item>
+          <item id="1d763d961f6947ea8a7d703996088769" iid="b7b1ac5cb9be4c93980f52b15cf2be65" container="b1a7b884ce534467aa7f8e95fce45d52" container-iid="f75624a271ec4e82b854ac41a559bd93" creation-date="12/07/2026 16:33:03" order-index="7" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="507.5" ay="451.5" awidth="25" aheight="25" x="507.5" y="451.5" width="25" height="25" />
+            <attached-parts>
+              <attached-part ref="9e5625074cb446dda3ad33e8366ab161" />
+            </attached-parts>
+            <interface />
+          </item>
+          <item id="79b8c5147ef34006a9ba7c6e3c718b10" iid="9e5625074cb446dda3ad33e8366ab161" container="b1a7b884ce534467aa7f8e95fce45d52" container-iid="f75624a271ec4e82b854ac41a559bd93" creation-date="12/07/2026 16:33:03" order-index="8" type="relation">
+            <layout line-style="perpendicular" lock-to-fields="false" auto-path="" x1="520" y1="526" x2="520" y2="476" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="520" y="526" />
+                <point x="520" y="476" />
+              </points>
+            </layout>
+            <attached-parts>
+              <attached-part ref="b7b1ac5cb9be4c93980f52b15cf2be65" />
+            </attached-parts>
+            <relation from="279b96df9c2a4ddaaeecb3eee84aee8e" from-iid="3860cc97ce514584aeb2f2b1ab36d11b" to="1d763d961f6947ea8a7d703996088769" to-iid="b7b1ac5cb9be4c93980f52b15cf2be65" />
+          </item>
+          <item id="6ad87c06feb248659a25717d4b200836" iid="ff2370206eda4bd6bbca39405d778d42" creation-date="12/07/2026 16:33:28" order-index="9" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="520" y1="424" x2="520" y2="452" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="520" y="424" />
+                <point x="520" y="452" />
+              </points>
+            </layout>
+            <relation from="a3b1da80e0a941489427cec776e35aa1" from-iid="71d47baed0114bc4a6687ddccc584577" to="1d763d961f6947ea8a7d703996088769" to-iid="b7b1ac5cb9be4c93980f52b15cf2be65" />
+          </item>
+          <item id="33a942be3d984c9688ccc3df26665090" iid="86b33c4e7304416a8a31caef1f16f83e" creation-date="12/07/2026 16:36:31" order-index="12" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="172" y1="224" x2="450" y2="606" start-border-pos="0.625" end-border-pos="0.87421875" start-local-pos="70" end-local-pos="80.5" name-position="0,20">
+              <points>
+                <point x="172" y="224" />
+                <point x="450" y="606" />
+              </points>
+            </layout>
+            <relation from="70eac12e5e8840538c08639ebea0483b" from-iid="9618f464cc53461bbb9acdbc6b1da7e5" to="279b96df9c2a4ddaaeecb3eee84aee8e" to-iid="3860cc97ce514584aeb2f2b1ab36d11b" />
+          </item>
+          <item id="84441804ab864978abfa849dbd173208" iid="cd221a13cf184da7b51ef9e7713ee988" creation-date="12/07/2026 16:37:12" order-index="13" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="590" y1="606" x2="813" y2="606" start-border-pos="0.37578125" end-border-pos="0.87421875" start-local-pos="80.5" end-local-pos="80.5" name-position="0,20">
+              <points>
+                <point x="590" y="606" />
+                <point x="813" y="606" />
+              </points>
+            </layout>
+            <relation from="279b96df9c2a4ddaaeecb3eee84aee8e" from-iid="3860cc97ce514584aeb2f2b1ab36d11b" to="074b75e812bd457e8163ca8a05d0ee0f" to-iid="b04aaf228d74443380870c2320ba22c9" />
+          </item>
+          <item id="5f6b282ce40648ad9e5ae7b62e0d49ae" iid="a241ccfab9d04244a5bc3c4f7cd17dfc" creation-date="12/07/2026 16:37:29" order-index="14" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="520" y1="686" x2="520" y2="809" start-border-pos="0.625" end-border-pos="0.125" start-local-pos="70" end-local-pos="70" name-position="0,20">
+              <points>
+                <point x="520" y="686" />
+                <point x="520" y="809" />
+              </points>
+            </layout>
+            <relation from="279b96df9c2a4ddaaeecb3eee84aee8e" from-iid="3860cc97ce514584aeb2f2b1ab36d11b" to="0c214fa35bce4ba6b1b20f996475e91f" to-iid="a3e22b84df74490ea9ec79172cbfd0ea" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
