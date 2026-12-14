@@ -2,7 +2,7 @@
 <sim-project version="15.21" multi-file="no" uid="simp6885ffa8af5f4725b7244e5d75c22a38" creation-date="10/17/2026 11:41:19">
   <meta>
     <name>SW Porject</name>
-    <authors>Mohamed Reda</authors>
+    <authors>mohamed gamal</authors>
     <description />
   </meta>
   <counters models="1">
@@ -113,7 +113,7 @@
       </counter>
       <counter>
         <item-type type-id="class" type="Class" />
-        <value>8</value>
+        <value>15</value>
       </counter>
       <counter>
         <item-type type-id="fork" type="Fork" />
@@ -147,11 +147,11 @@
       </counter>
       <counter>
         <item-type type-id="relationship" type="Association" />
-        <value>42</value>
+        <value>49</value>
       </counter>
       <counter>
         <item-type type-id="property" type="Property" />
-        <value>130</value>
+        <value>156</value>
       </counter>
       <counter>
         <item-type type-id="extend" type="Entend" />
@@ -159,11 +159,11 @@
       </counter>
       <counter>
         <item-type type-id="universal-connector" type="Universal Connector" />
-        <value>123</value>
+        <value>125</value>
       </counter>
       <counter>
         <item-type type-id="dependency" type="Dependency" />
-        <value>10</value>
+        <value>12</value>
       </counter>
       <counter>
         <item-type type-id="include" type="Include" />
@@ -175,7 +175,7 @@
       </counter>
       <counter>
         <item-type type-id="class" type="Class" />
-        <value>13</value>
+        <value>20</value>
       </counter>
       <counter>
         <item-type type-id="sequence-action" type="Message" />
@@ -337,6 +337,10 @@
         <item-type type-id="enumeration" type="Enumeration" />
         <value>2</value>
       </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>2</value>
+      </counter>
     </entity-ids>
     <diagrams>
       <counter>
@@ -361,13 +365,13 @@
       </counter>
       <counter>
         <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
-        <value>6</value>
+        <value>8</value>
       </counter>
     </diagrams>
     <fields>
       <counter>
         <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
-        <value>43</value>
+        <value>51</value>
       </counter>
       <counter>
         <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.EnumerationItemField</type>
@@ -527,6 +531,26 @@
         <phone-number />
         <description />
         <color>#00000000</color>
+        <working-schedule uid="ws-205d6a4f135c4a18bee2cc6586c5c6df" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Mohamed</first-name>
+        <last-name>Reda</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-63830e9d6c794e4ebb21f788ce253b76" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>mohamed</first-name>
+        <last-name>gamal</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
       </person>
     </persons>
     <teams />
@@ -545,18 +569,24 @@
       <parameters />
       <types>
         <type id="UUID" name="UUID" />
+        <type id="Class:bea8793ba8ca40af8b0c99dd232965d7" name="Filter" class-ref="bea8793ba8ca40af8b0c99dd232965d7" />
+        <type id="Class:217d38b30762409cb0a4e349fb0047d3" name="User" class-ref="217d38b30762409cb0a4e349fb0047d3" />
         <type id="Class:f6be3c2e40ba40229b120169fbde6caf" name="MaterialType" class-ref="f6be3c2e40ba40229b120169fbde6caf" />
+        <type id="Class:70bec04b5f4844798ec602b6efb3a355" name="Material" class-ref="70bec04b5f4844798ec602b6efb3a355" />
         <type id="UUId" name="UUId" />
         <type id="Class:ad37b23ca71b44f7a101e18066017c1c" name="Credentials" class-ref="ad37b23ca71b44f7a101e18066017c1c" />
-        <type id="string" name="string" />
         <type id="List&lt;PreferredTopic&gt;" name="List&lt;PreferredTopic&gt;" />
+        <type id="string" name="string" />
         <type id="List_Material" name="List&lt;Material&gt;" base-ref="List">
           <template-parameter ref="Material" />
         </type>
         <type id="Class:1fb2164a9ee24906841102e4b6e84e61" name="AuthService" class-ref="1fb2164a9ee24906841102e4b6e84e61" />
         <type id="Class:765434c5557e4135914d54214fb81d2d" name="Session" class-ref="765434c5557e4135914d54214fb81d2d" />
+        <type id="list&lt;filter&gt;" name="list&lt;filter&gt;" />
+        <type id="Class:4ed2f1402bc547cfbb92897dd2d9cec8" name="SearchQuery" class-ref="4ed2f1402bc547cfbb92897dd2d9cec8" />
         <type id="List&lt;Material&gt;" name="List&lt;Material&gt;" />
         <type id="Class:f0200c89579b4ce0b1b496444acb319d" name="Session" class-ref="f0200c89579b4ce0b1b496444acb319d" />
+        <type id="Class:e66b9d937b48409b921acb95446b8015" name="Account" class-ref="e66b9d937b48409b921acb95446b8015" />
         <type id="Int" name="Int" />
         <type id="Double" name="Double" />
         <type id="List" name="List" />
@@ -565,8 +595,13 @@
         <type id="Class:9d5d6e6a52f84884ade58d43c945f6f7" name="Database" class-ref="9d5d6e6a52f84884ade58d43c945f6f7" />
         <type id="Class:b290a654af094c31adaac02da67fe7e4" name="PreferredTopic" class-ref="b290a654af094c31adaac02da67fe7e4" />
         <type id="Class:di1ef294a0b67f4140ba5234e6c5b241263714" name="User" class-ref="di1ef294a0b67f4140ba5234e6c5b241263714" />
+        <type id="List_Class:e66b9d937b48409b921acb95446b8015" name="List&lt;Account&gt;" base-ref="List">
+          <template-parameter ref="Class:e66b9d937b48409b921acb95446b8015" />
+        </type>
+        <type id="Class:0d6628fd85d14e0ca1ebb1ab291305dc" name="Bookmark" class-ref="0d6628fd85d14e0ca1ebb1ab291305dc" />
         <type id="Class:ff3b2dbd183848ddaf499e2a256b15e2" name="LocalStorage" class-ref="ff3b2dbd183848ddaf499e2a256b15e2" />
         <type id="Class:22178ade6f404e5f8db1012fe89a9f88" name="AppUI" class-ref="22178ade6f404e5f8db1012fe89a9f88" />
+        <type id="Class:51e3b3d90f0848c0818043915a844495" name="AccountProfile" class-ref="51e3b3d90f0848c0818043915a844495" />
       </types>
     </custom-types>
   </types>
@@ -587,6 +622,9 @@
       <lifeline classifier-name="LocalStorage" selector="" is-multi-object="false" />
     </item>
     <item id="f3e8ab9646e84338b380167f84c7dd3b" cid="AC002" type="actor" name="Server " creation-date="10/18/2026 00:14:56" visibility="undefined" />
+    <item id="1b703c8c4f8b40fc8bd4be1092d1e1af" cid="PROP141" type="property" owner="58edd2b477e140e1ac9e4e653957e645" creator="" creation-date="12/08/2026 01:03:31" visibility="private">
+      <structural-feature type="Filter" type-id="Class:bea8793ba8ca40af8b0c99dd232965d7" />
+    </item>
     <item id="c65902b1b4814dbfa3bab6a71d703696" cid="FR002" type="fragment" name="update download status " creation-date="10/18/2026 15:56:51" visibility="undefined">
       <fragment operator="opt">
         <operands />
@@ -605,7 +643,7 @@
         <issues />
       </use-case>
     </item>
-    <item id="96ae1534281f41bba16d0f8961c942cd" cid="ELEM106" type="trigger" creator="" creation-date="12/07/2026 23:57:16">
+    <item id="96ae1534281f41bba16d0f8961c942cd" cid="ELEM106" type="trigger" creator="" creation-date="12/07/2026 23:57:16" visibility="undefined">
       <trigger />
     </item>
     <item id="b0219957b15a4bcc902223458e242dac" cid="SM011" type="sequence-action" name="Message8" creation-date="10/18/2026 15:53:06" from="fec2577d20f64369b29bfa6c7c4a204b" to="83d6b4212c994e2aa53281c95b72da52" visibility="package">
@@ -633,7 +671,7 @@
       <owned-items />
       <lifeline classifier-name="Database" selector="" is-multi-object="false" />
     </item>
-    <item id="fa86e4c8b02a4e4e9c554d21815b436e" cid="ELEM115" type="trigger" name="download" creator="" creation-date="12/08/2026 00:10:33">
+    <item id="fa86e4c8b02a4e4e9c554d21815b436e" cid="ELEM115" type="trigger" name="download" creator="" creation-date="12/08/2026 00:10:33" visibility="undefined">
       <trigger />
     </item>
     <item id="2949e3a443e04d96b03e16929a5b7bce" cid="PROP060" type="property" owner="dfc55af6d74646b4967f41472aa3a5b2" creator="" creation-date="10/18/2026 15:46:16" visibility="private" />
@@ -642,7 +680,7 @@
         <parameters />
       </sequence-action>
     </item>
-    <item id="b14ef5e5a41a4a97bd13c9d0db9e73a4" cid="ELEM113" type="trigger" name="back" creator="" creation-date="12/08/2026 00:09:32">
+    <item id="b14ef5e5a41a4a97bd13c9d0db9e73a4" cid="ELEM113" type="trigger" name="back" creator="" creation-date="12/08/2026 00:09:32" visibility="undefined">
       <trigger />
     </item>
     <item id="3a4142b74ce24174a8062fc1a5d6e46c" cid="SM007" type="sequence-action" name="Message4" creation-date="10/18/2026 15:44:04" from="c5f9a023307941ca89d7c56f4a14f5e0" to="33906fd0b132471c81d17964d3be2e3b" visibility="package">
@@ -669,11 +707,15 @@
         <stereotype id="593649d547064731a8e697d2afe3ca81_include_c" type="include" creation-date="10/18/2026 00:29:51" ref="" />
       </stereotype-instances>
     </item>
+    <item id="200c9f7faf5c49ebbf61a98919f21f2b" cid="PROP140" type="property" owner="58edd2b477e140e1ac9e4e653957e645" creator="" creation-date="12/08/2026 01:03:31" visibility="private">
+      <structural-feature type="SearchQuery" type-id="Class:4ed2f1402bc547cfbb92897dd2d9cec8" />
+      <property aggregation="composite" />
+    </item>
     <item id="7c846f2162c64314b0e6abfa10bd2d4a" cid="REL006" type="relationship" creation-date="10/18/2026 00:21:29" from="8506be98632848cfadf05387a85ad98d" to="532493b4d7e44a3497f3817d28585109" visibility="package">
       <owned-items />
       <relation from="8506be98632848cfadf05387a85ad98d" to="532493b4d7e44a3497f3817d28585109" derived="false">
-        <start-role id="umlar-6be66d45-8423-4799-8c04-dace8cf6f9bc" name="" navigability="" association-type="association" visibility="private" property-ref="d289758485bc46d3a98e957c7fdfb842" />
-        <end-role id="umlar-0e3ee2b0-d9fa-429c-8853-b45e3775cb40" name="" navigability="" association-type="association" visibility="private" property-ref="c00052117bca42388f839e217335707a" />
+        <start-role id="umlar-80084ad5-93cc-4be6-8b79-f74d26850f61" name="" navigability="" association-type="association" visibility="private" property-ref="d289758485bc46d3a98e957c7fdfb842" />
+        <end-role id="umlar-f2a2f897-16ed-43ee-aa8f-408ab239baa7" name="" navigability="" association-type="association" visibility="private" property-ref="c00052117bca42388f839e217335707a" />
       </relation>
     </item>
     <item id="c255bd00ad914a9bb3432980738475ee" cid="PROP057" type="property" owner="34a490aed1424b628854000980d4698d" creator="" creation-date="10/18/2026 15:46:09" visibility="private" />
@@ -682,7 +724,7 @@
       <owned-items />
       <lifeline classifier-name="AppUI" selector="" is-multi-object="false" />
     </item>
-    <item id="45e5a46e949b4994b59a9a1529831739" cid="ELEM109" type="trigger" name="no results" creator="" creation-date="12/08/2026 00:00:58">
+    <item id="45e5a46e949b4994b59a9a1529831739" cid="ELEM109" type="trigger" name="no results" creator="" creation-date="12/08/2026 00:00:58" visibility="undefined">
       <trigger />
     </item>
     <item id="680216c199274e51819711f88579bf8b" cid="ES017" type="activation-bar" name="ExecutionSpecification17" owner="8ecc7ce516264642a6f740ed3ae37483" creation-date="10/18/2026 15:44:33" visibility="undefined">
@@ -695,6 +737,9 @@
         <issues />
       </use-case>
     </item>
+    <item id="1ccefee1fb3a4f72b49fd8ee3f258006" cid="PROP143" type="property" owner="f579b5b6ccf3404e9439a18d5d8c17ab" creator="" creation-date="12/08/2026 01:07:00" visibility="private">
+      <structural-feature type="Material" type-id="Class:70bec04b5f4844798ec602b6efb3a355" />
+    </item>
     <item id="c5f9a023307941ca89d7c56f4a14f5e0" cid="ES012" type="activation-bar" name="ExecutionSpecification12" owner="0f1aa735b6f54d0fad1365533cd042e9" creation-date="10/18/2026 15:43:23" visibility="undefined">
       <activation-bar lifeline-ref="0f1aa735b6f54d0fad1365533cd042e9" />
     </item>
@@ -702,10 +747,13 @@
       <trigger />
     </item>
     <item id="22178ade6f404e5f8db1012fe89a9f88" cid="C001" type="class" name="AppUI" creator="" creation-date="10/18/2026 15:04:15" visibility="undefined" />
+    <item id="91172d2d85614e85af6b6f7265500b1d" cid="PROP144" type="property" owner="774da505b1fe4afd86c36692b01e632f" creator="" creation-date="12/08/2026 01:07:09" visibility="private">
+      <structural-feature type="Bookmark" type-id="Class:0d6628fd85d14e0ca1ebb1ab291305dc" />
+    </item>
     <item id="a81f8693f4714810a9a1ca0a65f12851" cid="PROP022" type="property" owner="ad2e77ee5a9a435dbd0d1dd49c149745" creator="" creation-date="10/17/2026 19:27:37" visibility="private" />
     <item id="7d2325f589fc49489198b9a48c9b60e6" cid="PROP021" type="property" owner="ad2e77ee5a9a435dbd0d1dd49c149745" creator="" creation-date="10/17/2026 19:27:37" visibility="private" />
     <item id="664ff59ce31e4f0fb80433c9945fc557" cid="PROP039" type="property" owner="6a3696e98e1f4bc0b422648dc1e711bf" creator="" creation-date="10/18/2026 14:55:53" visibility="private" />
-    <item id="349c1242ad8b493f8a86a5c02adeb29e" cid="ELEM044" type="state-machine" name="StateMachineDiagram4" creator="" creation-date="12/07/2026 23:43:25">
+    <item id="349c1242ad8b493f8a86a5c02adeb29e" cid="ELEM044" type="state-machine" name="StateMachineDiagram4" creator="" creation-date="12/07/2026 23:43:25" visibility="undefined">
       <owned-items />
     </item>
     <item id="eb44528ae91c4e37b18b37a5a53e352a" cid="ES029" type="activation-bar" name="ExecutionSpecification29" owner="c4e4ea82d9e943f4ac2824c11c28e742" creation-date="10/18/2026 15:54:21" visibility="undefined" />
@@ -771,7 +819,7 @@
     <item id="450369dd54514482899ed4c3130504c2" cid="ELEM066" type="trigger" name="reauthenticate" creator="" creation-date="12/07/2026 02:51:10" visibility="undefined">
       <trigger />
     </item>
-    <item id="be68778a4c2243ec8f225ee347baeb8b" cid="ELEM114" type="trigger" name="bookmark" creator="" creation-date="12/08/2026 00:10:13">
+    <item id="be68778a4c2243ec8f225ee347baeb8b" cid="ELEM114" type="trigger" name="bookmark" creator="" creation-date="12/08/2026 00:10:13" visibility="undefined">
       <trigger />
     </item>
     <item id="2f14f94e12ce43dca8b92bba4b6d1fd3" cid="ES033" type="activation-bar" name="ExecutionSpecification33" owner="9453e432d221436bbd8d1a876983d24c" creation-date="10/18/2026 15:58:41" visibility="undefined">
@@ -799,6 +847,9 @@
       </fragment>
     </item>
     <item id="f9886690603348f2bcee21f71732e193" cid="PROP045" type="property" owner="449b99e97e4144cb835eaa392e3cb647" creator="" creation-date="10/18/2026 14:56:43" visibility="private" />
+    <item id="674fdcac774840cdb1e254588b74df58" cid="PROP145" type="property" owner="774da505b1fe4afd86c36692b01e632f" creator="" creation-date="12/08/2026 01:07:09" visibility="private">
+      <structural-feature type="User" type-id="Class:217d38b30762409cb0a4e349fb0047d3" />
+    </item>
     <item id="6ca877b6ed304ffd969f889ecf4490c7" cid="ES021" type="activation-bar" name="ExecutionSpecification21" owner="8ecc7ce516264642a6f740ed3ae37483" creation-date="10/18/2026 15:46:06" visibility="undefined">
       <activation-bar lifeline-ref="8ecc7ce516264642a6f740ed3ae37483" />
     </item>
@@ -806,8 +857,8 @@
     <item id="d738ca817d304253a86e8fae65b3f55e" cid="REL021" type="relationship" creation-date="10/18/2026 00:29:25" from="f3e8ab9646e84338b380167f84c7dd3b" to="532493b4d7e44a3497f3817d28585109" visibility="package">
       <owned-items />
       <relation from="f3e8ab9646e84338b380167f84c7dd3b" to="532493b4d7e44a3497f3817d28585109" derived="false">
-        <start-role id="umlar-0f1c8605-2597-43a8-a9bd-3fffbe9f0c8d" name="" navigability="" association-type="association" visibility="private" property-ref="fbbce386fa574d8bae8fa97f09005358" />
-        <end-role id="umlar-794693ea-328d-4feb-a794-c0119de499d3" name="" navigability="" association-type="association" visibility="private" property-ref="836d44597e1d4075a3b54f2963d8b53f" />
+        <start-role id="umlar-748b95a3-e1f5-44c1-973d-9e8a2b74b998" name="" navigability="" association-type="association" visibility="private" property-ref="fbbce386fa574d8bae8fa97f09005358" />
+        <end-role id="umlar-a79ba42d-2de5-45de-b300-f11baeef2734" name="" navigability="" association-type="association" visibility="private" property-ref="836d44597e1d4075a3b54f2963d8b53f" />
       </relation>
     </item>
     <item id="feb7404f8264433384c6b1bbaa3d53c8" cid="PROP055" type="property" owner="4560310e4727497eb9a46c7842ceeaab" creator="" creation-date="10/18/2026 15:46:02" visibility="private" />
@@ -844,8 +895,8 @@
     <item id="2a6f39a647e545cd835228ac2f3b23f2" cid="REL009" type="relationship" creation-date="10/18/2026 00:22:16" from="8506be98632848cfadf05387a85ad98d" to="25a651de9d984e7391a73736afa4c97e" visibility="package">
       <owned-items />
       <relation from="8506be98632848cfadf05387a85ad98d" to="25a651de9d984e7391a73736afa4c97e" derived="false">
-        <start-role id="umlar-dfde387d-f8ab-4707-bb3b-010a9c363a91" name="" navigability="" association-type="association" visibility="private" property-ref="8c8fa2694e834c9f8286cccf3d6f81b0" />
-        <end-role id="umlar-f61b6f1e-4d42-4123-8f26-65f847287c14" name="" navigability="" association-type="association" visibility="private" property-ref="190aae9bfd994336b4bd161804297dfd" />
+        <start-role id="umlar-aafc76aa-a884-4d64-a868-2f678c60db4d" name="" navigability="" association-type="association" visibility="private" property-ref="8c8fa2694e834c9f8286cccf3d6f81b0" />
+        <end-role id="umlar-223a9e8f-bd28-4231-9300-444c1f2a64d7" name="" navigability="" association-type="association" visibility="private" property-ref="190aae9bfd994336b4bd161804297dfd" />
       </relation>
     </item>
     <item id="ef46dcfee6954ea7af91d8b352de24c9" cid="PROP047" type="property" name="user" creator="" creation-date="10/18/2026 15:04:01" visibility="undefined">
@@ -856,7 +907,7 @@
         <required-interface-ref>27e6cd9f95bb4c488b6408bd64f9352a</required-interface-ref>
       </interface>
     </item>
-    <item id="2bfe4fd3296d4dfab0c16511e4bba114" cid="ELEM112" type="trigger" name="select material" creator="" creation-date="12/08/2026 00:09:14">
+    <item id="2bfe4fd3296d4dfab0c16511e4bba114" cid="ELEM112" type="trigger" name="select material" creator="" creation-date="12/08/2026 00:09:14" visibility="undefined">
       <trigger />
     </item>
     <item id="27e6cd9f95bb4c488b6408bd64f9352a" cid="RQI001" type="uml-required-interface-end" name="Isearch" creator="" creation-date="12/08/2026 00:31:45">
@@ -875,7 +926,7 @@
       </sequence-action>
     </item>
     <item id="0a5b3cb542384a15b67593fc9a066170" cid="PROP014" type="property" owner="fc8112091dea4c0da18c9e8475ab41e7" creator="" creation-date="10/17/2026 19:26:45" visibility="private" />
-    <item id="6895977b93114118b49c43f05ee4d867" cid="ELEM111" type="trigger" name="refine query" creator="" creation-date="12/08/2026 00:08:04">
+    <item id="6895977b93114118b49c43f05ee4d867" cid="ELEM111" type="trigger" name="refine query" creator="" creation-date="12/08/2026 00:08:04" visibility="undefined">
       <trigger />
     </item>
     <item id="818930fb95b64942965a3554a2877cea" cid="IOP002" type="interaction-operand" name="InteractionOperand2" creation-date="10/18/2026 15:51:23" visibility="undefined">
@@ -894,14 +945,14 @@
     <item id="cee4c7a71a3d45d6b86a3bedfa21e67e" cid="ELEM089" type="trigger" name="No" creator="" creation-date="12/07/2026 20:52:42" visibility="undefined">
       <trigger />
     </item>
-    <item id="784fed7274eb43a181912601a5d6c8b1" cid="ELEM108" type="trigger" name="clear query" creator="" creation-date="12/07/2026 23:57:54">
+    <item id="784fed7274eb43a181912601a5d6c8b1" cid="ELEM108" type="trigger" name="clear query" creator="" creation-date="12/07/2026 23:57:54" visibility="undefined">
       <trigger />
     </item>
     <item id="07fbb92b251c44a19f4ad5d1f9d1803f" cid="REL007" type="relationship" creation-date="10/18/2026 00:21:37" from="8506be98632848cfadf05387a85ad98d" to="5f64592fc32f433f93d966120cff1e1c" visibility="package">
       <owned-items />
       <relation from="8506be98632848cfadf05387a85ad98d" to="5f64592fc32f433f93d966120cff1e1c" derived="false">
-        <start-role id="umlar-e2602a2d-f73e-4cd9-a91f-1f80e7a9be51" name="" navigability="" association-type="association" visibility="private" property-ref="ffa90cd07958412288bf2f95fb807f58" />
-        <end-role id="umlar-8160f6ad-e4bc-46b9-ba10-670674467983" name="" navigability="" association-type="association" visibility="private" property-ref="20d2ea25c50f48bb89cf8be30f85b815" />
+        <start-role id="umlar-8abd6b9c-0f20-4380-8175-d932d26e0d19" name="" navigability="" association-type="association" visibility="private" property-ref="ffa90cd07958412288bf2f95fb807f58" />
+        <end-role id="umlar-8e826bbf-c236-4f1d-ade5-5b6e0322be48" name="" navigability="" association-type="association" visibility="private" property-ref="20d2ea25c50f48bb89cf8be30f85b815" />
       </relation>
     </item>
     <item id="e213ad8b8d2340909e0242bab5fd7a08" cid="PROP046" type="property" owner="449b99e97e4144cb835eaa392e3cb647" creator="" creation-date="10/18/2026 14:56:43" visibility="private" />
@@ -913,8 +964,8 @@
     <item id="c8a6a2cf78674cedb96a9ffa09746584" cid="REL008" type="relationship" creation-date="10/18/2026 00:21:46" from="8506be98632848cfadf05387a85ad98d" to="89e13e05dad84e19b0179286602b3854" visibility="package">
       <owned-items />
       <relation from="8506be98632848cfadf05387a85ad98d" to="89e13e05dad84e19b0179286602b3854" derived="false">
-        <start-role id="umlar-4c0b0243-e502-452c-8155-c966cd17da73" name="" navigability="" association-type="association" visibility="private" property-ref="2e9c8fc0aaa84db8a6b8f773cd486e77" />
-        <end-role id="umlar-43de01b6-819f-45d9-b50b-530a9565d419" name="" navigability="" association-type="association" visibility="private" property-ref="7e2728c836f34c82b3887177c4ea2d6d" />
+        <start-role id="umlar-e4da2e0d-e206-44ed-9e35-318910359544" name="" navigability="" association-type="association" visibility="private" property-ref="2e9c8fc0aaa84db8a6b8f773cd486e77" />
+        <end-role id="umlar-79b98b22-5e26-4cc3-bf86-90cf6c8fea8f" name="" navigability="" association-type="association" visibility="private" property-ref="7e2728c836f34c82b3887177c4ea2d6d" />
       </relation>
     </item>
     <item id="92210fe0c9db401297dff2ee7c2dc60a" cid="SYS001" type="system-boundary" name="Libro" creation-date="10/18/2026 00:14:26">
@@ -950,7 +1001,7 @@
     <item id="5f155bb851fc47658cf7d326adb24c74" cid="ELEM091" type="trigger" name="Submit credentials" creator="" creation-date="12/07/2026 20:54:13" visibility="undefined">
       <trigger />
     </item>
-    <item id="ae1e89c621c445bd81a53ee3573a0e78" cid="ELEM094" type="trigger" name="enter query" creator="" creation-date="12/07/2026 23:53:22">
+    <item id="ae1e89c621c445bd81a53ee3573a0e78" cid="ELEM094" type="trigger" name="enter query" creator="" creation-date="12/07/2026 23:53:22" visibility="undefined">
       <trigger />
     </item>
     <item id="b59b13441dc343c787912bb8c9d37257" cid="ELEM084" type="trigger" name="Retry" creator="" creation-date="12/07/2026 20:51:06" visibility="undefined">
@@ -972,6 +1023,9 @@
       <activation-bar lifeline-ref="9453e432d221436bbd8d1a876983d24c" />
     </item>
     <item id="d8516acc386d4b009fe306a0b858ceb6" cid="PROP032" type="property" owner="c350856ae98d436dbd1d3a3008c8de00" creator="" creation-date="10/17/2026 19:28:28" visibility="private" />
+    <item id="52049ea116414388923f68accd6f60bd" cid="PROP142" type="property" owner="f579b5b6ccf3404e9439a18d5d8c17ab" creator="" creation-date="12/08/2026 01:07:00" visibility="private">
+      <structural-feature type="Bookmark" type-id="Class:0d6628fd85d14e0ca1ebb1ab291305dc" />
+    </item>
     <item id="e36356c4063b47ac98def4479f4293f3" cid="PROP064" type="property" owner="8c945479505b45348d070fc32196ab90" creator="" creation-date="10/18/2026 16:49:11" visibility="private" />
     <item id="29fc56619dff4daeb89fa6ae41dc7c85" cid="ES018" type="activation-bar" name="ExecutionSpecification18" owner="9453e432d221436bbd8d1a876983d24c" creation-date="10/18/2026 15:44:43" visibility="undefined">
       <activation-bar lifeline-ref="9453e432d221436bbd8d1a876983d24c" />
@@ -1037,23 +1091,23 @@
           <item id="34a490aed1424b628854000980d4698d" cid="REL027" type="relationship" creator="" creation-date="10/18/2026 15:46:09" from="di1ef294a0b67f4140ba5234e6c5b241263714" to="1b497a29b7df42c4adfba936f2f44869" visibility="package">
             <owned-items />
             <relation from="di1ef294a0b67f4140ba5234e6c5b241263714" to="1b497a29b7df42c4adfba936f2f44869" derived="false">
-              <start-role id="umlar-094b7b6b-bcd8-4f80-9d4c-fe17504f44e9" name="" navigability="" association-type="association" visibility="private" property-ref="c255bd00ad914a9bb3432980738475ee" />
-              <end-role id="umlar-364c9a14-e05e-4944-bd18-e7b1498cb83b" name="" navigability="" association-type="association" visibility="private" property-ref="ea25cd3d5ad945e7aa8428404d323532" />
+              <start-role id="umlar-0b75ec75-f643-47aa-95a5-62b74ef20ccc" name="" navigability="" association-type="association" visibility="private" property-ref="c255bd00ad914a9bb3432980738475ee" />
+              <end-role id="umlar-b6549a9c-a6ac-4069-a191-150190d8afbf" name="" navigability="" association-type="association" visibility="private" property-ref="ea25cd3d5ad945e7aa8428404d323532" />
             </relation>
           </item>
           <item id="8eedcecf62884b85ae470453fddca755" cid="REL037" type="relationship" creator="" creation-date="10/18/2026 16:50:08" from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="dfc55af6d74646b4967f41472aa3a5b2" visibility="package">
             <owned-items />
             <relation from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="dfc55af6d74646b4967f41472aa3a5b2" derived="false">
-              <start-role id="umlar-fad3e4c7-bf55-40d7-9fa1-ac3c1663895e" name="" navigability="" association-type="association" visibility="private" property-ref="390e70125364489bbfab93f41ee1cdc3" />
-              <end-role id="umlar-b89c5d5b-8fb1-4694-a121-a93de88cbf01" name="" navigability="" association-type="association" visibility="private" property-ref="75aa3d764fcd47048db19990401026ad" />
+              <start-role id="umlar-a2af7c49-1e28-4acc-928c-72bf50f34cf8" name="" navigability="" association-type="association" visibility="private" property-ref="390e70125364489bbfab93f41ee1cdc3" />
+              <end-role id="umlar-4aa52d94-8f34-4b0f-8339-2a2c6f809b06" name="" navigability="" association-type="association" visibility="private" property-ref="75aa3d764fcd47048db19990401026ad" />
             </relation>
           </item>
           <item id="312ec818ff004b869137f8010b18e553" cid="AC009" type="actor" name="User" creator="" creation-date="10/18/2026 15:44:55" visibility="undefined" />
           <item id="e330c7f27d8342eaa3934bb955e4b923" cid="REL024" type="relationship" creator="" creation-date="10/18/2026 15:45:41" from="di1ef294a0b67f4140ba5234e6c5b241263714" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" visibility="package">
             <owned-items />
             <relation from="di1ef294a0b67f4140ba5234e6c5b241263714" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" derived="false">
-              <start-role id="umlar-08453aea-6acb-4e44-a63b-fefa2962da36" name="" navigability="" association-type="association" visibility="private" property-ref="7a335713fb9040fabd210b647fdcc457" />
-              <end-role id="umlar-214e0720-ea26-4ca2-bfca-8ae20540cd58" name="" navigability="" association-type="association" visibility="private" property-ref="010991c18d284ec0a4c614a1dd20b961" />
+              <start-role id="umlar-ecb9a01d-3780-4757-8bbc-6b4d3b9a4c76" name="" navigability="" association-type="association" visibility="private" property-ref="7a335713fb9040fabd210b647fdcc457" />
+              <end-role id="umlar-22422fa3-1a72-446c-850b-455e4be46542" name="" navigability="" association-type="association" visibility="private" property-ref="010991c18d284ec0a4c614a1dd20b961" />
             </relation>
           </item>
           <item id="7601eeb8cfb84f2e8fb64bfb26ae5e39" cid="UC014" type="use-case" name="Manage Account" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/18/2026 15:42:30" visibility="undefined">
@@ -1068,15 +1122,15 @@
           <item id="ef69ba0a8790479ca80b5b2ae3e07f9a" cid="REL035" type="relationship" creator="" creation-date="10/18/2026 16:49:54" from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" visibility="package">
             <owned-items />
             <relation from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" derived="false">
-              <start-role id="umlar-c55c72a6-ec0a-4465-b052-f318d946c522" name="" navigability="" association-type="association" visibility="private" property-ref="a6d7229e41854d2c88dbf089e279844e" />
-              <end-role id="umlar-4664ba54-612f-4a4e-921c-ed916d694e9e" name="" navigability="" association-type="association" visibility="private" property-ref="8583402604b7409bb5dbaa0806d7f42a" />
+              <start-role id="umlar-804c9e49-5109-474a-bf10-0693878fd018" name="" navigability="" association-type="association" visibility="private" property-ref="a6d7229e41854d2c88dbf089e279844e" />
+              <end-role id="umlar-a7100528-01d6-4fb8-b29b-246231bbcd3d" name="" navigability="" association-type="association" visibility="private" property-ref="8583402604b7409bb5dbaa0806d7f42a" />
             </relation>
           </item>
           <item id="fea041c90d19492fbd8da8bdbe728941" cid="REL029" type="relationship" creator="" creation-date="10/18/2026 15:46:26" from="di1ef294a0b67f4140ba5234e6c5b241263714" to="f39800ed284641e1a58d75b05eecf680" visibility="package">
             <owned-items />
             <relation from="di1ef294a0b67f4140ba5234e6c5b241263714" to="f39800ed284641e1a58d75b05eecf680" derived="false">
-              <start-role id="umlar-901e4fe3-8f11-40bd-95c0-077400586370" name="" navigability="" association-type="association" visibility="private" property-ref="a9c31526a9094d19b5e67d4059643eac" />
-              <end-role id="umlar-5558d80d-ad51-4b5b-b6b8-65b64c94b6e1" name="" navigability="" association-type="association" visibility="private" property-ref="93b0f6b05f9a408e92fee24e6234e681" />
+              <start-role id="umlar-9bf872da-8b8e-4357-a69a-33d80274fb22" name="" navigability="" association-type="association" visibility="private" property-ref="a9c31526a9094d19b5e67d4059643eac" />
+              <end-role id="umlar-0e5ffd2f-4ff2-471a-bccb-51e00eaf3c44" name="" navigability="" association-type="association" visibility="private" property-ref="93b0f6b05f9a408e92fee24e6234e681" />
             </relation>
           </item>
           <item id="a01fa4f5c1b64b2d82960725ce9bf0bf" cid="UC015" type="use-case" name="Edit Profile" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/18/2026 15:42:43" visibility="undefined">
@@ -1089,8 +1143,8 @@
           <item id="4560310e4727497eb9a46c7842ceeaab" cid="REL026" type="relationship" creator="" creation-date="10/18/2026 15:46:02" from="di1ef294a0b67f4140ba5234e6c5b241263714" to="a01fa4f5c1b64b2d82960725ce9bf0bf" visibility="package">
             <owned-items />
             <relation from="di1ef294a0b67f4140ba5234e6c5b241263714" to="a01fa4f5c1b64b2d82960725ce9bf0bf" derived="false">
-              <start-role id="umlar-014fc0c7-56e3-43cf-a210-fd54b1112b3b" name="" navigability="" association-type="association" visibility="private" property-ref="feb7404f8264433384c6b1bbaa3d53c8" />
-              <end-role id="umlar-6570f408-6034-4896-9fc2-5e0e444a26bd" name="" navigability="" association-type="association" visibility="private" property-ref="f925f9eb3fd249b58404622d203c0228" />
+              <start-role id="umlar-84fce00e-b4d8-4148-8f08-104ae0db0124" name="" navigability="" association-type="association" visibility="private" property-ref="feb7404f8264433384c6b1bbaa3d53c8" />
+              <end-role id="umlar-134a5fbf-f309-4a63-9e9b-625634f8a66d" name="" navigability="" association-type="association" visibility="private" property-ref="f925f9eb3fd249b58404622d203c0228" />
             </relation>
           </item>
           <item id="68ea5917e9cf40bbaa54a9efab9b75c8" cid="GNR006" type="generalization" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/18/2026 15:48:19" from="a01fa4f5c1b64b2d82960725ce9bf0bf" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" visibility="package" />
@@ -1111,29 +1165,29 @@
           <item id="dfc55af6d74646b4967f41472aa3a5b2" cid="REL028" type="relationship" creator="" creation-date="10/18/2026 15:46:16" from="di1ef294a0b67f4140ba5234e6c5b241263714" to="5088a7e501274258b26f2d063099d0d3" visibility="package">
             <owned-items />
             <relation from="di1ef294a0b67f4140ba5234e6c5b241263714" to="5088a7e501274258b26f2d063099d0d3" derived="false">
-              <start-role id="umlar-95603867-44c0-4a3e-a517-31108e6e0caf" name="" navigability="" association-type="association" visibility="private" property-ref="703dab1b0faf4a8eac026d4112f89552" />
-              <end-role id="umlar-9935b263-d3d5-4e07-ba33-2e2350029e2c" name="" navigability="" association-type="association" visibility="private" property-ref="2949e3a443e04d96b03e16929a5b7bce" />
+              <start-role id="umlar-955a7e4f-66f2-4298-b21d-38b85c592ba7" name="" navigability="" association-type="association" visibility="private" property-ref="703dab1b0faf4a8eac026d4112f89552" />
+              <end-role id="umlar-040e9026-cd5f-46f0-bf29-6c7b926ff334" name="" navigability="" association-type="association" visibility="private" property-ref="2949e3a443e04d96b03e16929a5b7bce" />
             </relation>
           </item>
           <item id="08ec1c5227e542448176d3f1b07f231b" cid="REL032" type="relationship" creator="" creation-date="10/18/2026 16:49:34" from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="a01fa4f5c1b64b2d82960725ce9bf0bf" visibility="package">
             <owned-items />
             <relation from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="a01fa4f5c1b64b2d82960725ce9bf0bf" derived="false">
-              <start-role id="umlar-486e1d2e-4508-4348-b6fd-49251b58355f" name="" navigability="" association-type="association" visibility="private" property-ref="a4a306014a1e468fb7f97d589d2d15ad" />
-              <end-role id="umlar-2b844e27-4622-45f9-b5f3-9a533790d948" name="" navigability="" association-type="association" visibility="private" property-ref="14feb37d70e04ed1905f0a73fff6e678" />
+              <start-role id="umlar-5ecec21a-142a-4049-91c0-1f113c3ef481" name="" navigability="" association-type="association" visibility="private" property-ref="a4a306014a1e468fb7f97d589d2d15ad" />
+              <end-role id="umlar-25dca9e1-d916-4da0-a9f2-f9a29ff3df59" name="" navigability="" association-type="association" visibility="private" property-ref="14feb37d70e04ed1905f0a73fff6e678" />
             </relation>
           </item>
           <item id="8c945479505b45348d070fc32196ab90" cid="REL030" type="relationship" creator="" creation-date="10/18/2026 16:49:11" from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="1b497a29b7df42c4adfba936f2f44869" visibility="package">
             <owned-items />
             <relation from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="1b497a29b7df42c4adfba936f2f44869" derived="false">
-              <start-role id="umlar-8a79d0ca-b8e9-4c1f-bda6-7a58a6501a5e" name="" navigability="" association-type="association" visibility="private" property-ref="0c481dbb3c474342825e36a906bdb7f8" />
-              <end-role id="umlar-952506a1-a4a1-4baf-aafe-326bb26fa113" name="" navigability="" association-type="association" visibility="private" property-ref="e36356c4063b47ac98def4479f4293f3" />
+              <start-role id="umlar-684d2147-55a3-42ab-bd30-5a14f5c1f3e1" name="" navigability="" association-type="association" visibility="private" property-ref="0c481dbb3c474342825e36a906bdb7f8" />
+              <end-role id="umlar-3868a5cb-8b05-453c-924e-5dfee42114f3" name="" navigability="" association-type="association" visibility="private" property-ref="e36356c4063b47ac98def4479f4293f3" />
             </relation>
           </item>
           <item id="3f0d5517ed274b75890242b64895dfa4" cid="REL038" type="relationship" creator="" creation-date="10/18/2026 16:50:21" from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="f39800ed284641e1a58d75b05eecf680" visibility="package">
             <owned-items />
             <relation from="2a6d8a9186cd42a7a6dec9ca8da924c6" to="f39800ed284641e1a58d75b05eecf680" derived="false">
-              <start-role id="umlar-a072f1d1-b605-4fbd-ad44-ba97130e5d49" name="" navigability="" association-type="association" visibility="private" property-ref="691a748158124718a8243ebedf2a4d8b" />
-              <end-role id="umlar-b02ec04f-757e-40a5-ae6d-fbdf67d2c999" name="" navigability="" association-type="association" visibility="private" property-ref="3fb2cb51a07d4347baee8731c35d473a" />
+              <start-role id="umlar-e68be7ef-c923-42ab-b421-24bb570449c1" name="" navigability="" association-type="association" visibility="private" property-ref="691a748158124718a8243ebedf2a4d8b" />
+              <end-role id="umlar-bfac4c8d-dea1-41f2-af9a-e8ddcdebfce6" name="" navigability="" association-type="association" visibility="private" property-ref="3fb2cb51a07d4347baee8731c35d473a" />
             </relation>
           </item>
           <item id="f572517f90f34b3a8ec4d65b692e55a2" cid="GNR005" type="generalization" creator="" creation-date="10/18/2026 15:48:07" from="5088a7e501274258b26f2d063099d0d3" to="7601eeb8cfb84f2e8fb64bfb26ae5e39" visibility="package" />
@@ -1742,7 +1796,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-activity" id="paa1a0d10474041c886c50969d908b7cd_789442475" name="ActivityDiagram1" order-index="4" overview-order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-19,-69" zoom="0.7">
+      <diagram type="uml-activity" id="paa1a0d10474041c886c50969d908b7cd_789442475" name="ActivityDiagram1" order-index="4" overview-order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-36,7" zoom="0.7">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -2469,6 +2523,156 @@
           </item>
         </layer>
       </diagram>
+      <diagram type="uml-class" id="pc6215089e56747e19a87ce834ae17cef_522158558" name="ClassDiagram7" order-index="7" overview-order-index="4" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-153,-72" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>12/08/2026 12:40:32</creation-date>
+          <change-date>12/08/2026 12:49:05</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="b0804603114b423092cff9e12d047601" cid="PROP153" type="property" name="accounts" owner="a48886ccaa69495ab4b9177acf53877d" creator="" creation-date="12/08/2026 12:44:15" visibility="private">
+            <structural-feature type="List&lt;Account&gt;" type-id="List_Class:e66b9d937b48409b921acb95446b8015" />
+          </item>
+          <item id="e66b9d937b48409b921acb95446b8015" cid="C016" type="class" name="Account" creator="" creation-date="12/08/2026 12:41:22">
+            <owned-items />
+            <attributes>
+              <attribute id="a73c67b18e29f4867870491fe255bd16a81" cid="PROP146" name="accountId" creation-date="12/08/2026 12:41:34" property-ref="bf67437457f140308b303e21d7154780" />
+              <attribute id="ae4d37185c8724b869ff5a92337179a95220" cid="PROP147" name="email" creation-date="12/08/2026 12:41:47" property-ref="33614f9f271e4e549cbdab6f9faf9fde" />
+              <attribute id="af169841c0c624bb1a3f565813b126b72377" cid="PROP148" name="displayName" creation-date="12/08/2026 12:41:59" property-ref="8c99415787014491a25e92398152c297" />
+              <attribute id="acc2ffbe0ccc240e0a4dc8a34d8903c33421" cid="PROP149" name="isActive" creation-date="12/08/2026 12:42:09" property-ref="eb91410bdb7b4ffbbb03afe9af1301d0" />
+            </attributes>
+            <operations>
+              <operation id="o69e76dcefced4a0680988c68753376e7872" cid="OP043" name="switchTo" creation-date="12/08/2026 12:42:44" type="" type-id="" visibility="public" />
+              <operation id="o5b68ebfdb44947f6915bcd0fc77390dd73" cid="OP044" name="remove" creation-date="12/08/2026 12:42:53" type="" type-id="" visibility="public" />
+              <operation id="o64868c9dcc22472db35b8ff221b2cb5d141" cid="OP045" name="editProfile" creation-date="12/08/2026 12:42:58" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="a48886ccaa69495ab4b9177acf53877d" cid="C018" type="class" name="AccountList" creator="" creation-date="12/08/2026 12:44:06">
+            <owned-items />
+            <attributes>
+              <attribute id="a46bae12402ea425a858113e5b54cc22c998" cid="PROP153" name="accounts" creation-date="12/08/2026 12:44:15" property-ref="b0804603114b423092cff9e12d047601" />
+            </attributes>
+            <operations>
+              <operation id="o6eba4ce31e2e45969484706acb1c2663167" cid="OP046" name="add" creation-date="12/08/2026 12:44:30" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pc7e860b27dd74bc69cc46b264f84aa75" name="a" type="" type-id="" creation-date="12/08/2026 12:44:34" />
+                </parameters>
+              </operation>
+              <operation id="o546881f3022e4c189c19dbd0566a71cc94" cid="OP047" name="remove" creation-date="12/08/2026 12:44:38" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pc17818e8cab340a2bef92633fd6691bc" name="a" type="" type-id="" creation-date="12/08/2026 12:44:44" />
+                </parameters>
+              </operation>
+              <operation id="o2609986efb534271b34abbfc15f21c8c944" cid="OP048" name="removeActive" creation-date="12/08/2026 12:44:45" type="Account" type-id="Class:e66b9d937b48409b921acb95446b8015" visibility="public" />
+            </operations>
+          </item>
+          <item id="f26330712d2f493a94c70d9d17e611ce" cid="C019" type="class" name="AccountService" creator="" creation-date="12/08/2026 12:45:03">
+            <operations>
+              <operation id="oce13633450604574bce081e64908641973" cid="OP049" name="switchAccount" creation-date="12/08/2026 12:45:45" type="Account" type-id="Class:e66b9d937b48409b921acb95446b8015" visibility="public">
+                <parameters>
+                  <parameter id="pd65c1d8627de4f50ac48a2f64f5530e8" name="id" type="UUId" type-id="UUId" creation-date="12/08/2026 12:45:52" />
+                </parameters>
+              </operation>
+              <operation id="o14cdc5ac9bc34165afa8162f3ff58569588" cid="OP050" name="addAccount" creation-date="12/08/2026 12:45:58" type="Account" type-id="Class:e66b9d937b48409b921acb95446b8015" visibility="public">
+                <parameters>
+                  <parameter id="p0c3b8f26d9384da3b3e8d605e04ff879" name="id" type="UUId" type-id="UUId" creation-date="12/08/2026 12:46:15" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="4c8682ac2c6c4d709e8bbfeacf53c066" cid="PROP152" type="property" name="bio" owner="51e3b3d90f0848c0818043915a844495" creator="" creation-date="12/08/2026 12:43:53" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="a66089a94a24442c908dc4bdf609b550" cid="PROP151" type="property" name="avatarUrl" owner="51e3b3d90f0848c0818043915a844495" creator="" creation-date="12/08/2026 12:43:35" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="0e353bcdb1a046bda06fbf6608a789f1" cid="PROP150" type="property" name="displayName" owner="51e3b3d90f0848c0818043915a844495" creator="" creation-date="12/08/2026 12:43:22" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="d3c7666ddf75430db9ac72fb67156755" cid="REL048" type="relationship" creator="" creation-date="12/08/2026 12:49:05" from="e66b9d937b48409b921acb95446b8015" to="51e3b3d90f0848c0818043915a844495" visibility="package">
+            <relation from="e66b9d937b48409b921acb95446b8015" to="51e3b3d90f0848c0818043915a844495" derived="false">
+              <start-role id="umlar-bf7717be-9356-4def-8079-77c5edca2401" name="" navigability="" association-type="association" visibility="private" />
+              <end-role id="umlar-6f1e7fcb-a586-4cc5-9e59-32de32fdd556" name="" navigability="" association-type="association" visibility="private" />
+            </relation>
+          </item>
+          <item id="ec219c2364db43589113991803236722" cid="REL046" type="relationship" name="1..*" creator="" creation-date="12/08/2026 12:47:57" from="a48886ccaa69495ab4b9177acf53877d" to="e66b9d937b48409b921acb95446b8015" visibility="package">
+            <relation from="a48886ccaa69495ab4b9177acf53877d" to="e66b9d937b48409b921acb95446b8015" derived="false">
+              <start-role id="umlar-45c3ffdf-f852-4676-a504-5faa2189c546" name="" navigability="" association-type="association" visibility="private" />
+              <end-role id="umlar-8688e286-fbee-48ff-9b97-240837cfe0ab" name="" navigability="" association-type="association" visibility="private" />
+            </relation>
+          </item>
+          <item id="eb91410bdb7b4ffbbb03afe9af1301d0" cid="PROP149" type="property" name="isActive" owner="e66b9d937b48409b921acb95446b8015" creator="" creation-date="12/08/2026 12:42:09" visibility="private">
+            <structural-feature type="Boolean" type-id="Uml.Boolean" />
+          </item>
+          <item id="33614f9f271e4e549cbdab6f9faf9fde" cid="PROP147" type="property" name="email" owner="e66b9d937b48409b921acb95446b8015" creator="" creation-date="12/08/2026 12:41:47" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="51e3b3d90f0848c0818043915a844495" cid="C017" type="class" name="AccountProfile" creator="" creation-date="12/08/2026 12:43:13">
+            <owned-items />
+            <attributes>
+              <attribute id="a3fd57f6baf6b4b509e83837942c3df3763" cid="PROP150" name="displayName" creation-date="12/08/2026 12:43:22" property-ref="0e353bcdb1a046bda06fbf6608a789f1" />
+              <attribute id="a1a1c382095b74587bcc7fd6dcde3c3a4303" cid="PROP151" name="avatarUrl" creation-date="12/08/2026 12:43:35" property-ref="a66089a94a24442c908dc4bdf609b550" />
+              <attribute id="ae88c69aa1ca24713b4090cf139cb93cb228" cid="PROP152" name="bio" creation-date="12/08/2026 12:43:53" property-ref="4c8682ac2c6c4d709e8bbfeacf53c066" />
+            </attributes>
+          </item>
+          <item id="8c99415787014491a25e92398152c297" cid="PROP148" type="property" name="displayName" owner="e66b9d937b48409b921acb95446b8015" creator="" creation-date="12/08/2026 12:41:59" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="bf67437457f140308b303e21d7154780" cid="PROP146" type="property" name="accountId" owner="e66b9d937b48409b921acb95446b8015" creator="" creation-date="12/08/2026 12:41:34" visibility="private">
+            <structural-feature type="UUId" type-id="UUId" />
+          </item>
+        </abstract-items>
+        <layer id="70a3dd57a43a42848559b1de049e608b" name="Default" visible="true" enabled="true" locked="false">
+          <item id="e66b9d937b48409b921acb95446b8015" iid="ef26867135444d05868be8668f6f1177" show-fields="true" creation-date="12/08/2026 12:41:22" order-index="0" type="entity">
+            <layout ax="140" ay="210" awidth="140" aheight="172" x="144" y="209" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="51e3b3d90f0848c0818043915a844495" iid="c9b6666742b745debec35458e4deec62" show-fields="true" creation-date="12/08/2026 12:43:13" order-index="1" type="entity">
+            <layout ax="370" ay="210" awidth="140" aheight="160" x="372" y="211" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="a48886ccaa69495ab4b9177acf53877d" iid="65344639776246788221208ea2bcc73f" show-fields="true" creation-date="12/08/2026 12:44:06" order-index="2" type="entity">
+            <layout ax="-90" ay="220" awidth="140" aheight="160" x="-90" y="220" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="f26330712d2f493a94c70d9d17e611ce" iid="0a2800af2617469dab41a784e673ce96" show-fields="true" creation-date="12/08/2026 12:45:03" order-index="3" type="entity">
+            <layout ax="790" ay="210" awidth="140" aheight="160" x="786" y="206" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ec219c2364db43589113991803236722" iid="0db6adb96a64481eaaffb4f8cfec61af" creation-date="12/08/2026 12:47:57" order-index="4" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="50" y1="300" x2="140" y2="298" start-border-pos="0.375" end-border-pos="0.8724563953488372" name-position="0,20">
+              <points>
+                <point x="50" y="300" />
+                <point x="140" y="298" />
+              </points>
+            </layout>
+            <relation from="a48886ccaa69495ab4b9177acf53877d" from-iid="65344639776246788221208ea2bcc73f" to="e66b9d937b48409b921acb95446b8015" to-iid="ef26867135444d05868be8668f6f1177" />
+          </item>
+          <item id="d3c7666ddf75430db9ac72fb67156755" iid="9cc06164d16648c78b52a9b6b4297fac" creation-date="12/08/2026 12:49:05" order-index="5" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="280" y1="296" x2="370" y2="290" start-border-pos="0.375" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="280" y="296" />
+                <point x="370" y="290" />
+              </points>
+            </layout>
+            <relation from="e66b9d937b48409b921acb95446b8015" from-iid="ef26867135444d05868be8668f6f1177" to="51e3b3d90f0848c0818043915a844495" to-iid="c9b6666742b745debec35458e4deec62" />
+          </item>
+        </layer>
+      </diagram>
     </model>
     <model id="pce25da0e26394769b7459475c88181b8_690565533" name="Authentication &amp; Onboarding" namespace="" order-index="0" expanded="true">
       <meta>
@@ -2551,36 +2755,36 @@
           <item id="1c06b6345dfb4687bc4277a0f7f13639" cid="REL019" type="relationship" creator="" creation-date="10/18/2026 14:55:42" from="33ecc80196394ae68dfb4f17f5dc9d19" to="dafae1ce89a44a2f9844c634958fe5d3" visibility="package">
             <owned-items />
             <relation from="33ecc80196394ae68dfb4f17f5dc9d19" to="dafae1ce89a44a2f9844c634958fe5d3" derived="false">
-              <start-role id="umlar-dce267ff-4ffb-4a45-89fa-630d93279dc2" name="" navigability="" association-type="association" visibility="private" property-ref="bfbccbbfaf4a4ad2a180555bec870a89" />
-              <end-role id="umlar-905d0d02-6455-497b-a293-7c8a6001a2bc" name="" navigability="" association-type="association" visibility="private" property-ref="33a7af841fa34e53967ed2101364793a" />
+              <start-role id="umlar-77e425b9-9cce-4108-8c41-ded969e7b490" name="" navigability="" association-type="association" visibility="private" property-ref="bfbccbbfaf4a4ad2a180555bec870a89" />
+              <end-role id="umlar-4f35e72b-418d-4b03-af43-63812616b639" name="" navigability="" association-type="association" visibility="private" property-ref="33a7af841fa34e53967ed2101364793a" />
             </relation>
           </item>
           <item id="b0bf19f643224a76b5ee208a56fcbf62" cid="REL021" type="relationship" creator="" creation-date="10/18/2026 14:55:59" from="33ecc80196394ae68dfb4f17f5dc9d19" to="dc6fed904c044dc68317733f9144f545" visibility="package">
             <owned-items />
             <relation from="33ecc80196394ae68dfb4f17f5dc9d19" to="dc6fed904c044dc68317733f9144f545" derived="false">
-              <start-role id="umlar-9f68363c-ed64-42fc-a414-03d6d9a091ef" name="" navigability="" association-type="association" visibility="private" property-ref="0c515f4552e0443a8f5be7ecdc04da02" />
-              <end-role id="umlar-e6358049-a842-4964-a1da-1c7b0f100115" name="" navigability="" association-type="association" visibility="private" property-ref="e8e7fe45a9a4471093cb1b3593ba7cb7" />
+              <start-role id="umlar-967f9b8c-c5a0-4392-bae1-b8ab87401782" name="" navigability="" association-type="association" visibility="private" property-ref="0c515f4552e0443a8f5be7ecdc04da02" />
+              <end-role id="umlar-bc51e41d-d5c4-40f4-8cda-f782ed445d33" name="" navigability="" association-type="association" visibility="private" property-ref="e8e7fe45a9a4471093cb1b3593ba7cb7" />
             </relation>
           </item>
           <item id="6a3696e98e1f4bc0b422648dc1e711bf" cid="REL020" type="relationship" creator="" creation-date="10/18/2026 14:55:53" from="1c06b6345dfb4687bc4277a0f7f13639" to="e29c2f7934834aeca875425c84eecdc1" visibility="package">
             <owned-items />
             <relation from="1c06b6345dfb4687bc4277a0f7f13639" to="e29c2f7934834aeca875425c84eecdc1" derived="false">
-              <start-role id="umlar-89e8f430-cb4f-4676-937d-996315c322ba" name="" navigability="" association-type="association" visibility="private" property-ref="664ff59ce31e4f0fb80433c9945fc557" />
-              <end-role id="umlar-c11d72af-c171-445d-8f9a-75d0ffddc268" name="" navigability="" association-type="association" visibility="private" property-ref="1cd6833b2127491ab6e8420ea70e2611" />
+              <start-role id="umlar-7bf448cc-6f9d-4ce0-b087-cfbc8a3f96a1" name="" navigability="" association-type="association" visibility="private" property-ref="664ff59ce31e4f0fb80433c9945fc557" />
+              <end-role id="umlar-0cf99087-f3c8-4465-a3c6-a3d50ee69079" name="" navigability="" association-type="association" visibility="private" property-ref="1cd6833b2127491ab6e8420ea70e2611" />
             </relation>
           </item>
           <item id="88d698d4ce2a43b78d104e079687082a" cid="REL022" type="relationship" creator="" creation-date="10/18/2026 14:56:30" from="67bfc82614804021870cc258c034d85f" to="6a3696e98e1f4bc0b422648dc1e711bf" visibility="package">
             <owned-items />
             <relation from="67bfc82614804021870cc258c034d85f" to="6a3696e98e1f4bc0b422648dc1e711bf" derived="false">
-              <start-role id="umlar-e852c596-9396-4e86-bde6-a9d5e8f84a65" name="" navigability="" association-type="association" visibility="private" property-ref="77b4e8092d344b4bba4ce7730ca1e2e7" />
-              <end-role id="umlar-b4ab5e2e-b4a2-4fb8-b233-7e9c73ce7f03" name="" navigability="" association-type="association" visibility="private" property-ref="67e33aa14121484bada64b8a045d00f9" />
+              <start-role id="umlar-1d43b85b-877e-4905-8761-c5539a962b4b" name="" navigability="" association-type="association" visibility="private" property-ref="77b4e8092d344b4bba4ce7730ca1e2e7" />
+              <end-role id="umlar-eb2cdd92-9ff1-4703-98f1-00cf103043f0" name="" navigability="" association-type="association" visibility="private" property-ref="67e33aa14121484bada64b8a045d00f9" />
             </relation>
           </item>
           <item id="449b99e97e4144cb835eaa392e3cb647" cid="REL023" type="relationship" creator="" creation-date="10/18/2026 14:56:43" from="67bfc82614804021870cc258c034d85f" to="dafae1ce89a44a2f9844c634958fe5d3" visibility="package">
             <owned-items />
             <relation from="67bfc82614804021870cc258c034d85f" to="dafae1ce89a44a2f9844c634958fe5d3" derived="false">
-              <start-role id="umlar-726bfdc7-d425-4871-92ec-cd115f4e8a00" name="" navigability="" association-type="association" visibility="private" property-ref="f9886690603348f2bcee21f71732e193" />
-              <end-role id="umlar-1289bd33-1fef-4264-acc8-50e9c2348d5a" name="" navigability="" association-type="association" visibility="private" property-ref="e213ad8b8d2340909e0242bab5fd7a08" />
+              <start-role id="umlar-b9dcee5f-1b00-486a-b531-9f9cf23b4487" name="" navigability="" association-type="association" visibility="private" property-ref="f9886690603348f2bcee21f71732e193" />
+              <end-role id="umlar-75c49619-3704-419c-a2a8-94fd8a10822b" name="" navigability="" association-type="association" visibility="private" property-ref="e213ad8b8d2340909e0242bab5fd7a08" />
             </relation>
           </item>
           <item id="difdf080579bd14f0fb5a21f894080368b1340" veid="0dba82b3f48d422b86928646b86bc37e" cid="AC002" type="actor" name="Actor1" creator="" creation-date="10/17/2026 12:13:38" visibility="undefined" />
@@ -3769,7 +3973,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-class" id="p40d2a5dd63284144a714706487237234_735349905" name="ClassDiagram1" order-index="6" overview-order-index="4" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+      <diagram type="uml-class" id="p40d2a5dd63284144a714706487237234_735349905" name="ClassDiagram1" order-index="6" overview-order-index="4" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,180">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -3816,15 +4020,15 @@
           <item id="2f070d98cbec4458881ecccd4f6af28f" cid="REL041" type="relationship" creator="" creation-date="12/07/2026 21:35:57" from="b68c0e0ccb294041ba6a9fbade05df76" to="b290a654af094c31adaac02da67fe7e4" visibility="package">
             <owned-items />
             <relation from="b68c0e0ccb294041ba6a9fbade05df76" to="b290a654af094c31adaac02da67fe7e4" derived="false">
-              <start-role id="umlar-b71c1609-430a-4a2a-bd4d-8a68de2d04d3" name="" navigability="" association-type="association" visibility="private" property-ref="16a52a67947c4d24aeab2f81e4ff03ee" />
-              <end-role id="umlar-5f3e1041-1cab-4c9d-8661-bbd59c81711a" name="" navigability="" association-type="association" visibility="private" property-ref="764569615d974c978dd85a8710ad3f7a" />
+              <start-role id="umlar-f7213d73-03f4-48bb-b5df-f27fae06f00d" name="" navigability="" association-type="association" visibility="private" property-ref="16a52a67947c4d24aeab2f81e4ff03ee" />
+              <end-role id="umlar-6498e117-57e7-47ef-b7a2-90540b9e0bb7" name="" navigability="" association-type="association" visibility="private" property-ref="764569615d974c978dd85a8710ad3f7a" />
             </relation>
           </item>
           <item id="93b39cfdb4a8420abc3a4846c03b70f3" cid="REL040" type="relationship" creator="" creation-date="12/07/2026 21:35:19" from="b68c0e0ccb294041ba6a9fbade05df76" to="f0200c89579b4ce0b1b496444acb319d" visibility="package">
             <owned-items />
             <relation from="b68c0e0ccb294041ba6a9fbade05df76" to="f0200c89579b4ce0b1b496444acb319d" derived="false">
-              <start-role id="umlar-c3300edf-2509-493f-a531-cc927e2c62e5" name="" navigability="" association-type="association" visibility="private" property-ref="271c1c3db9c142deb40ee61c009da019" />
-              <end-role id="umlar-d2efd2d4-0fc3-4659-b636-6ad11b05eb24" name="" navigability="" association-type="association" visibility="private" property-ref="87f4a937bee14901b26e3f36e5a2ecb1" />
+              <start-role id="umlar-50fc1b68-6ed3-4960-800d-895d700328e3" name="" navigability="" association-type="association" visibility="private" property-ref="271c1c3db9c142deb40ee61c009da019" />
+              <end-role id="umlar-bd6294a5-af1e-4564-a133-876e82fbb943" name="" navigability="" association-type="association" visibility="private" property-ref="87f4a937bee14901b26e3f36e5a2ecb1" />
             </relation>
           </item>
           <item id="3d3b96f536074cdfa3baa391c6c34617" cid="PROP110" type="property" name="topicId" owner="b290a654af094c31adaac02da67fe7e4" creator="" creation-date="12/07/2026 21:32:12" visibility="private">
@@ -4047,8 +4251,8 @@
           <item id="ad2e77ee5a9a435dbd0d1dd49c149745" cid="REL011" type="relationship" creator="" creation-date="10/17/2026 19:27:37" from="fc8112091dea4c0da18c9e8475ab41e7" to="35d42b55a49a467bb26723e5898872b7" visibility="package">
             <owned-items />
             <relation from="fc8112091dea4c0da18c9e8475ab41e7" to="35d42b55a49a467bb26723e5898872b7" derived="false">
-              <start-role id="umlar-7fe07ab8-85f9-40e1-97d4-1de175222923" name="" navigability="" association-type="association" visibility="private" property-ref="7d2325f589fc49489198b9a48c9b60e6" />
-              <end-role id="umlar-bcbba00c-4b86-4fad-8ce2-93130ffb5841" name="" navigability="" association-type="association" visibility="private" property-ref="a81f8693f4714810a9a1ca0a65f12851" />
+              <start-role id="umlar-4b8813ae-4a96-4ac2-b432-9278810e311f" name="" navigability="" association-type="association" visibility="private" property-ref="7d2325f589fc49489198b9a48c9b60e6" />
+              <end-role id="umlar-33f275f7-159c-4d30-83a1-a7daca944016" name="" navigability="" association-type="association" visibility="private" property-ref="a81f8693f4714810a9a1ca0a65f12851" />
             </relation>
           </item>
           <item id="53d129e15cf44a888a74f5688b9860f2" cid="EX001" type="extend" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/17/2026 19:28:56" from="c44c7cf3e75a4ec487e2f31ba502b61a" to="ba78311f44ce42d89ed50f079a52f8ee" visibility="package">
@@ -4064,8 +4268,8 @@
           <item id="fc8112091dea4c0da18c9e8475ab41e7" cid="REL007" type="relationship" creator="" creation-date="10/17/2026 19:26:45" from="33ecc80196394ae68dfb4f17f5dc9d19" to="c44c7cf3e75a4ec487e2f31ba502b61a" visibility="package">
             <owned-items />
             <relation from="33ecc80196394ae68dfb4f17f5dc9d19" to="c44c7cf3e75a4ec487e2f31ba502b61a" derived="false">
-              <start-role id="umlar-f5f9a9e1-acb7-4dcb-97b5-7c733a95c78f" name="" navigability="" association-type="association" visibility="private" property-ref="04bf861670b343aaa560a0f942f2a917" />
-              <end-role id="umlar-1ceb639b-0604-4551-98a0-f887ceab28fa" name="" navigability="" association-type="association" visibility="private" property-ref="0a5b3cb542384a15b67593fc9a066170" />
+              <start-role id="umlar-d50ef821-dbb1-4b0a-8b26-aedbb94e5987" name="" navigability="" association-type="association" visibility="private" property-ref="04bf861670b343aaa560a0f942f2a917" />
+              <end-role id="umlar-b2a8b4fc-1251-4da4-839a-2ab597262321" name="" navigability="" association-type="association" visibility="private" property-ref="0a5b3cb542384a15b67593fc9a066170" />
             </relation>
           </item>
           <item id="ba78311f44ce42d89ed50f079a52f8ee" cid="UC001" type="use-case" name="Search Material" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/17/2026 19:21:02" visibility="undefined">
@@ -4080,15 +4284,15 @@
           <item id="621e900ac79744a3a989a28e9eef8b91" cid="REL006" type="relationship" creator="" creation-date="10/17/2026 19:26:32" from="33ecc80196394ae68dfb4f17f5dc9d19" to="ba78311f44ce42d89ed50f079a52f8ee" visibility="package">
             <owned-items />
             <relation from="33ecc80196394ae68dfb4f17f5dc9d19" to="ba78311f44ce42d89ed50f079a52f8ee" derived="false">
-              <start-role id="umlar-5e4065e9-6eee-464f-a28b-eaafa5300507" name="" navigability="" association-type="association" visibility="private" property-ref="7fd2f853155c4e428ba1f20feb433f18" />
-              <end-role id="umlar-a97a49cd-81a8-4e74-9bb5-0b116773964b" name="" navigability="" association-type="association" visibility="private" property-ref="21d0bd58b5e0404c9b28beaf2fd677df" />
+              <start-role id="umlar-263c7e1c-2a07-4622-b30d-67f75a380979" name="" navigability="" association-type="association" visibility="private" property-ref="7fd2f853155c4e428ba1f20feb433f18" />
+              <end-role id="umlar-f08f741e-edc0-460c-a2ab-9d63d7793275" name="" navigability="" association-type="association" visibility="private" property-ref="21d0bd58b5e0404c9b28beaf2fd677df" />
             </relation>
           </item>
           <item id="47e7f780b11f4a4db1b4a7920498f39e" cid="REL018" type="relationship" creator="" creation-date="10/17/2026 20:52:12" from="67bfc82614804021870cc258c034d85f" to="ba78311f44ce42d89ed50f079a52f8ee" visibility="package">
             <owned-items />
             <relation from="67bfc82614804021870cc258c034d85f" to="ba78311f44ce42d89ed50f079a52f8ee" derived="false">
-              <start-role id="umlar-4da7e2f9-ccb9-4e47-b6f8-5264181f3a89" name="" navigability="" association-type="association" visibility="private" property-ref="7159cfdd4c36431380f14c1f9d972c66" />
-              <end-role id="umlar-ea6e1e56-1c71-4bd7-b497-72796de5ecdc" name="" navigability="" association-type="association" visibility="private" property-ref="62680f95cd5b416c86d9e58c8b105449" />
+              <start-role id="umlar-7566b490-a91c-400f-ab51-2b4ec5b2b040" name="" navigability="" association-type="association" visibility="private" property-ref="7159cfdd4c36431380f14c1f9d972c66" />
+              <end-role id="umlar-bf797dfe-3944-4f71-9712-42467a53f5d4" name="" navigability="" association-type="association" visibility="private" property-ref="62680f95cd5b416c86d9e58c8b105449" />
             </relation>
           </item>
           <item id="1fd59a2d32124fcf9f451dee8c30c471" cid="SYS001" type="system-boundary" name="Libro" creator="" creation-date="10/17/2026 19:20:37">
@@ -4097,8 +4301,8 @@
           <item id="c350856ae98d436dbd1d3a3008c8de00" cid="REL016" type="relationship" creator="" creation-date="10/17/2026 19:28:28" from="450ba7fe7c61481facca7d524e0faef8" to="33ecc80196394ae68dfb4f17f5dc9d19" visibility="package">
             <owned-items />
             <relation from="450ba7fe7c61481facca7d524e0faef8" to="33ecc80196394ae68dfb4f17f5dc9d19" derived="false">
-              <start-role id="umlar-a7b16b59-a687-4374-b767-3d06b41349d8" name="" navigability="" association-type="association" visibility="private" property-ref="d38e25dd956c47d792365dafe3c6cdc9" />
-              <end-role id="umlar-17a42e67-b4b4-40dc-a247-a2fd62f3cc0d" name="" navigability="" association-type="association" visibility="private" property-ref="d8516acc386d4b009fe306a0b858ceb6" />
+              <start-role id="umlar-e698a917-9e44-4ffa-b9d2-6121f7a1ce4d" name="" navigability="" association-type="association" visibility="private" property-ref="d38e25dd956c47d792365dafe3c6cdc9" />
+              <end-role id="umlar-19c3952b-32b8-4022-9b46-b03e024401bb" name="" navigability="" association-type="association" visibility="private" property-ref="d8516acc386d4b009fe306a0b858ceb6" />
             </relation>
           </item>
           <item id="168af32d3b9e41a8b06b54b9751c99d8" cid="EX004" type="extend" owner="1fd59a2d32124fcf9f451dee8c30c471" creator="" creation-date="10/19/2026 19:32:52" from="450ba7fe7c61481facca7d524e0faef8" to="35d42b55a49a467bb26723e5898872b7" visibility="package">
@@ -4219,7 +4423,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-sequence" id="p71374fda435c44fdaf87712df3e2b7c7_362181353" name="SequenceDiagram1" order-index="2" overview-order-index="0" thumbnail-color="#FF00FFFF" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,443">
+      <diagram type="uml-sequence" id="p71374fda435c44fdaf87712df3e2b7c7_362181353" name="SequenceDiagram1" order-index="2" overview-order-index="0" thumbnail-color="#FF00FFFF" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,355">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -4457,7 +4661,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-activity" id="p0968608bd30f4a9298e28e33604cd1d7_801908177" name="ActivityDiagram1D" order-index="3" overview-order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-131,82" zoom="0.8">
+      <diagram type="uml-activity" id="p0968608bd30f4a9298e28e33604cd1d7_801908177" name="ActivityDiagram1D" order-index="3" overview-order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-105,82" zoom="0.8">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -4474,8 +4678,8 @@
           <version />
         </meta>
         <abstract-items>
-          <item id="98948a4cc8dd4685b06468377ea79df0" cid="IN009" type="initial-node" name="N" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:15:12" />
-          <item id="33465fb9fd57426bad40823404c519da" cid="ACT023" type="action" name="Send search request" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:09:47">
+          <item id="98948a4cc8dd4685b06468377ea79df0" cid="IN009" type="initial-node" name="N" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:15:12" visibility="undefined" />
+          <item id="33465fb9fd57426bad40823404c519da" cid="ACT023" type="action" name="Send search request" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:09:47" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
           <item id="0b2799fbaccc41cfb2594af9d07dee6c" cid="ELEM080" type="control-flow" creator="" creation-date="12/07/2026 23:20:07" from="e390ba6788aa46e89d7eb2d370922fb4" to="0f36a443c88442499e447318155f7c95" visibility="package" guard="server timeout" weight="">
@@ -4484,44 +4688,44 @@
           <item id="dfb6d9fa59294e628b82564b7a8438ff" cid="ELEM102" type="control-flow" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:33:05" from="15bb33ce88a44fbab12421e88880ab91" to="3d6072d247b04f34a4166cc2e001e35e" visibility="package" guard="" weight="">
             <control-flow from="15bb33ce88a44fbab12421e88880ab91" to="3d6072d247b04f34a4166cc2e001e35e" visibility="package" guard="" weight="" />
           </item>
-          <item id="3d6072d247b04f34a4166cc2e001e35e" cid="AFN005" type="activity-final-node" name="An" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:32:50" />
-          <item id="06612f44bca1499d8052098fd551593b" cid="IN008" type="initial-node" name="Start" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 22:48:03" />
-          <item id="b2b9cda4530c48a08ac3cc0017767dae" cid="IN010" type="initial-node" name="N" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:16:03" />
-          <item id="0b3385f3387741b182588ee436455a71" cid="ACT026" type="action" name="Query materials" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:19:00">
+          <item id="06612f44bca1499d8052098fd551593b" cid="IN008" type="initial-node" name="Start" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 22:48:03" visibility="undefined" />
+          <item id="3d6072d247b04f34a4166cc2e001e35e" cid="AFN005" type="activity-final-node" name="An" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:32:50" visibility="undefined" />
+          <item id="b2b9cda4530c48a08ac3cc0017767dae" cid="IN010" type="initial-node" name="N" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:16:03" visibility="undefined" />
+          <item id="0b3385f3387741b182588ee436455a71" cid="ACT026" type="action" name="Query materials" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:19:00" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
           <item id="ce56010e7efe439f96f798473d822743" cid="ELEM104" type="control-flow" creator="" creation-date="12/07/2026 23:37:46" from="1e42a886e9a74d5cacd8191a57a6a839" to="33465fb9fd57426bad40823404c519da" visibility="package" guard="" weight="">
             <control-flow from="1e42a886e9a74d5cacd8191a57a6a839" to="33465fb9fd57426bad40823404c519da" visibility="package" guard="" weight="" />
           </item>
-          <item id="0f36a443c88442499e447318155f7c95" cid="ACT025" type="action" name="Show rety option" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:15:45">
+          <item id="0f36a443c88442499e447318155f7c95" cid="ACT025" type="action" name="Show rety option" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:15:45" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
-          <item id="59c60ecc828740c082bc418fbdd1831d" cid="AFN001" type="activity-final-node" name="An" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:30:26" />
-          <item id="bf6b0c24c1f446ba8d4d627bfea8cd34" cid="AFN004" type="activity-final-node" name="An" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:32:04" />
-          <item id="f36dbc4524cd48f19fe498e34850c56f" cid="SL010" type="swimlane" name="Server" creator="" creation-date="12/07/2026 22:41:20">
+          <item id="59c60ecc828740c082bc418fbdd1831d" cid="AFN001" type="activity-final-node" name="An" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:30:26" visibility="undefined" />
+          <item id="bf6b0c24c1f446ba8d4d627bfea8cd34" cid="AFN004" type="activity-final-node" name="An" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:32:04" visibility="undefined" />
+          <item id="f36dbc4524cd48f19fe498e34850c56f" cid="SL010" type="swimlane" name="Server" creator="" creation-date="12/07/2026 22:41:20" visibility="undefined">
             <owned-items />
             <swimlane external="false" dimension="false" />
-          </item>
-          <item id="ebbe79f4b8814bf684bca9f2eb72ee79" cid="ELEM097" type="control-flow" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:27:10" from="c2fb29467fdc402eac24d0a82946e4e9" to="cc4d8684e4b944149f10d4d9f5ffb604" visibility="package" guard="" weight="">
-            <control-flow from="c2fb29467fdc402eac24d0a82946e4e9" to="cc4d8684e4b944149f10d4d9f5ffb604" visibility="package" guard="" weight="" />
           </item>
           <item id="5185da1b6c4d49ffae6fcabd6e80a110" cid="ELEM096" type="control-flow" name="Yes" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:26:24" from="c11a033ac04b4299b2634ac41b465af0" to="523804159aff448fb69af171975cc4a5" visibility="package" guard="" weight="">
             <control-flow from="c11a033ac04b4299b2634ac41b465af0" to="523804159aff448fb69af171975cc4a5" visibility="package" guard="" weight="" />
           </item>
+          <item id="ebbe79f4b8814bf684bca9f2eb72ee79" cid="ELEM097" type="control-flow" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:27:10" from="c2fb29467fdc402eac24d0a82946e4e9" to="cc4d8684e4b944149f10d4d9f5ffb604" visibility="package" guard="" weight="">
+            <control-flow from="c2fb29467fdc402eac24d0a82946e4e9" to="cc4d8684e4b944149f10d4d9f5ffb604" visibility="package" guard="" weight="" />
+          </item>
           <item id="001cbae0c9934446bf331f63c44a715e" cid="ELEM052" type="control-flow" creator="" creation-date="12/07/2026 23:12:23" from="1e42a886e9a74d5cacd8191a57a6a839" to="f740bbaf46bc4895aec8e71bd6dc82a5" visibility="package" guard="" weight="">
             <control-flow from="1e42a886e9a74d5cacd8191a57a6a839" to="f740bbaf46bc4895aec8e71bd6dc82a5" visibility="package" guard="" weight="" />
           </item>
-          <item id="cc4d8684e4b944149f10d4d9f5ffb604" cid="IN012" type="initial-node" name="N" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:26:57" />
+          <item id="cc4d8684e4b944149f10d4d9f5ffb604" cid="IN012" type="initial-node" name="N" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:26:57" visibility="undefined" />
           <item id="e390ba6788aa46e89d7eb2d370922fb4" cid="ELEM085" type="control-flow" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:24:09" from="0b3385f3387741b182588ee436455a71" to="c11a033ac04b4299b2634ac41b465af0" visibility="package" guard="" weight="">
             <control-flow from="0b3385f3387741b182588ee436455a71" to="c11a033ac04b4299b2634ac41b465af0" visibility="package" guard="" weight="" />
           </item>
           <item id="08b2d352866d4c879bacec1e27d537d2" cid="ELEM099" type="control-flow" creator="" creation-date="12/07/2026 23:27:49" from="523804159aff448fb69af171975cc4a5" to="15bb33ce88a44fbab12421e88880ab91" visibility="package" guard="" weight="">
             <control-flow from="523804159aff448fb69af171975cc4a5" to="15bb33ce88a44fbab12421e88880ab91" visibility="package" guard="" weight="" />
           </item>
-          <item id="96762931f6d14c72aed9dac5a3e94a9a" cid="ACT024" type="action" name="Highlight invalid filter" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:14:16">
+          <item id="96762931f6d14c72aed9dac5a3e94a9a" cid="ACT024" type="action" name="Highlight invalid filter" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:14:16" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
-          <item id="1e42a886e9a74d5cacd8191a57a6a839" cid="ACT022" type="action" name="Enter search query or select filter" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 22:48:21">
+          <item id="1e42a886e9a74d5cacd8191a57a6a839" cid="ACT022" type="action" name="Enter search query or select filter" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 22:48:21" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
           <item id="a6327e07217b4bbdbdd4b40a6dfc0c2b" cid="ELEM056" type="control-flow" creator="" creation-date="12/07/2026 23:16:17" from="0f36a443c88442499e447318155f7c95" to="b2b9cda4530c48a08ac3cc0017767dae" visibility="package" guard="" weight="">
@@ -4533,30 +4737,30 @@
           <item id="8526d62c3dba4294b7534b5c8b40b29e" cid="ELEM053" type="control-flow" creator="" creation-date="12/07/2026 23:13:35" from="1e42a886e9a74d5cacd8191a57a6a839" to="33465fb9fd57426bad40823404c519da" visibility="package" guard="" weight="">
             <control-flow from="1e42a886e9a74d5cacd8191a57a6a839" to="33465fb9fd57426bad40823404c519da" visibility="package" guard="" weight="" />
           </item>
-          <item id="523804159aff448fb69af171975cc4a5" cid="ACT028" type="action" name="sort results" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:26:08">
+          <item id="523804159aff448fb69af171975cc4a5" cid="ACT028" type="action" name="sort results" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:26:08" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
           <item id="f7429103d1e4495c9fb79b952b5247e4" cid="ELEM092" type="control-flow" name="else" creator="" creation-date="12/07/2026 23:25:42" from="c11a033ac04b4299b2634ac41b465af0" to="c2fb29467fdc402eac24d0a82946e4e9" visibility="package" guard="" weight="">
             <control-flow from="c11a033ac04b4299b2634ac41b465af0" to="c2fb29467fdc402eac24d0a82946e4e9" visibility="package" guard="" weight="" />
           </item>
-          <item id="5c1c55b4d7f84110b989a105ceb469bf" cid="AFN002" type="activity-final-node" name="AN" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:31:10" />
-          <item id="15bb33ce88a44fbab12421e88880ab91" cid="ACT029" type="action" name="display result" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:27:29">
+          <item id="5c1c55b4d7f84110b989a105ceb469bf" cid="AFN002" type="activity-final-node" name="AN" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:31:10" visibility="undefined" />
+          <item id="15bb33ce88a44fbab12421e88880ab91" cid="ACT029" type="action" name="display result" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:27:29" visibility="undefined">
             <action locally-reentrant="false" />
           </item>
-          <item id="c11a033ac04b4299b2634ac41b465af0" cid="DC007" type="decision" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:22:27" />
+          <item id="c11a033ac04b4299b2634ac41b465af0" cid="DC007" type="decision" owner="f36dbc4524cd48f19fe498e34850c56f" creator="" creation-date="12/07/2026 23:22:27" visibility="undefined" />
           <item id="36bcba9491654603b179d61410d74775" cid="ELEM048" type="control-flow" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 22:48:44" from="06612f44bca1499d8052098fd551593b" to="1e42a886e9a74d5cacd8191a57a6a839" visibility="package" guard="" weight="">
             <control-flow from="06612f44bca1499d8052098fd551593b" to="1e42a886e9a74d5cacd8191a57a6a839" visibility="package" guard="" weight="" />
           </item>
-          <item id="22bf7e29a8f9464eb334d206717ea8ff" cid="SL008" type="swimlane" name="User" creator="" creation-date="12/07/2026 22:38:04">
+          <item id="22bf7e29a8f9464eb334d206717ea8ff" cid="SL008" type="swimlane" name="User" creator="" creation-date="12/07/2026 22:38:04" visibility="undefined">
             <owned-items />
             <swimlane external="false" dimension="false" />
           </item>
-          <item id="c2fb29467fdc402eac24d0a82946e4e9" cid="ACT027" type="action" name="Show no material found" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:25:16">
+          <item id="f740bbaf46bc4895aec8e71bd6dc82a5" cid="SL009" type="swimlane" name="Libro App" creator="" creation-date="12/07/2026 22:39:50" visibility="undefined">
+            <owned-items />
+            <swimlane external="false" dimension="false" />
+          </item>
+          <item id="c2fb29467fdc402eac24d0a82946e4e9" cid="ACT027" type="action" name="Show no material found" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:25:16" visibility="undefined">
             <action locally-reentrant="false" />
-          </item>
-          <item id="f740bbaf46bc4895aec8e71bd6dc82a5" cid="SL009" type="swimlane" name="Libro App" creator="" creation-date="12/07/2026 22:39:50">
-            <owned-items />
-            <swimlane external="false" dimension="false" />
           </item>
           <item id="678c12f2e2474b5797d28e18348a267d" cid="ELEM067" type="control-flow" creator="" creation-date="12/07/2026 23:19:22" from="33465fb9fd57426bad40823404c519da" to="0b3385f3387741b182588ee436455a71" visibility="package" guard="" weight="">
             <control-flow from="33465fb9fd57426bad40823404c519da" to="0b3385f3387741b182588ee436455a71" visibility="package" guard="" weight="" />
@@ -4567,7 +4771,7 @@
           <item id="ae3a181c1ba9427fa87f0a433be563f2" cid="ELEM054" type="control-flow" owner="f740bbaf46bc4895aec8e71bd6dc82a5" creator="" creation-date="12/07/2026 23:14:47" from="33465fb9fd57426bad40823404c519da" visibility="package" guard="invalid filter" weight="">
             <control-flow from="33465fb9fd57426bad40823404c519da" visibility="package" guard="invalid filter" weight="" />
           </item>
-          <item id="46e85d3e7e9349ca8de75f56a39e34a0" cid="AFN003" type="activity-final-node" name="An" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:31:33" />
+          <item id="46e85d3e7e9349ca8de75f56a39e34a0" cid="AFN003" type="activity-final-node" name="An" owner="22bf7e29a8f9464eb334d206717ea8ff" creator="" creation-date="12/07/2026 23:31:33" visibility="undefined" />
           <item id="9ee69e05f9344c0bab03b237610ce3fb" cid="ELEM055" type="control-flow" creator="" creation-date="12/07/2026 23:15:32" from="96762931f6d14c72aed9dac5a3e94a9a" to="98948a4cc8dd4685b06468377ea79df0" visibility="package" guard="" weight="">
             <control-flow from="96762931f6d14c72aed9dac5a3e94a9a" to="98948a4cc8dd4685b06468377ea79df0" visibility="package" guard="" weight="" />
           </item>
@@ -4646,7 +4850,7 @@
                 <point x="176" y="491" />
               </points>
             </layout>
-            <relation from="0f36a443c88442499e447318155f7c95" from-iid="c6cb2918f55948ca9c77e4b70701946a" to="b2b9cda4530c48a08ac3cc0017767dae" to-iid="d9d0413a60584853b92170b8a4c8ae1f" />
+            <relation from="0f36a443c88442499e447318155f7c95" from-iid="c6cb2918f55948ca9c77e4b70701946a" />
           </item>
           <item id="0320ffae4f3f4ca982bdd904937064e2" iid="a0a81d49d8ed43c2a214799553a7739b" creation-date="12/07/2026 23:17:10" order-index="15" type="relation">
             <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="420" y1="412" x2="160" y2="421" start-border-pos="0.8622448979591837" end-border-pos="0.37102935791015623" start-local-pos="27" name-position="0,20">
@@ -4655,7 +4859,7 @@
                 <point x="160" y="421" />
               </points>
             </layout>
-            <relation from="96762931f6d14c72aed9dac5a3e94a9a" from-iid="1875ddfb4dc94531aa72ab0344a822d5" to="98948a4cc8dd4685b06468377ea79df0" to-iid="4351c4069a884cedb0c225c6d8462024" />
+            <relation from="96762931f6d14c72aed9dac5a3e94a9a" from-iid="1875ddfb4dc94531aa72ab0344a822d5" />
           </item>
           <item id="678c12f2e2474b5797d28e18348a267d" iid="bea409cd4870493d829743add5af7f5c" creation-date="12/07/2026 23:19:22" order-index="17" type="relation">
             <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="552" y1="306" x2="751" y2="306" start-border-pos="0.37755102040816324" end-border-pos="0.875" start-local-pos="25" end-local-pos="16" name-position="0,20">
@@ -4753,7 +4957,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-statechart" id="pfd8911d2b3504fb3b55f3e4e507c6af0_117439532" name="StateMachineDiagram4" order-index="4" overview-order-index="2" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,209" model-ref="349c1242ad8b493f8a86a5c02adeb29e">
+      <diagram type="uml-statechart" id="pfd8911d2b3504fb3b55f3e4e507c6af0_117439532" name="StateMachineDiagram4" order-index="4" overview-order-index="2" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,148" model-ref="349c1242ad8b493f8a86a5c02adeb29e">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -4775,19 +4979,19 @@
               <trigger ref="ae1e89c621c445bd81a53ee3573a0e78" />
             </transition>
           </item>
-          <item id="fc0884a767664c95b93dc00b3921e1eb" cid="ST017" type="state" name="idle" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:50:41">
+          <item id="fc0884a767664c95b93dc00b3921e1eb" cid="ST017" type="state" name="idle" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:50:41" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
             </state>
           </item>
-          <item id="fc47e986f0fa4958b45641a52cb1aac1" cid="ST021" type="state" name="viewing material" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/08/2026 00:08:46">
+          <item id="fc47e986f0fa4958b45641a52cb1aac1" cid="ST021" type="state" name="viewing material" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/08/2026 00:08:46" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
             </state>
           </item>
-          <item id="e60a291cd38144469a0c44b38c02655d" cid="IS003" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:48:57" />
+          <item id="e60a291cd38144469a0c44b38c02655d" cid="IS003" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:48:57" visibility="undefined" />
           <item id="d62b0abec3684e7caa605f5b4c561c5d" cid="ELEM117" type="general-transition" creator="" creation-date="12/08/2026 00:09:07" from="61bb47f02e634cbdbdd84059dae5ee56" to="fc47e986f0fa4958b45641a52cb1aac1" visibility="package">
             <transition kind="internal">
               <trigger ref="2bfe4fd3296d4dfab0c16511e4bba114" />
@@ -4801,15 +5005,15 @@
           <item id="46591c12a00b4e9bb60ddcebbaa52392" cid="ELEM098" type="general-transition" creator="" creation-date="12/07/2026 23:51:18" from="263ce3090f9b4df5bd445e3a550c3710" to="fc0884a767664c95b93dc00b3921e1eb" visibility="package">
             <transition kind="internal" />
           </item>
-          <item id="263ce3090f9b4df5bd445e3a550c3710" cid="IS005" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:49:55" />
-          <item id="998eabaf6832431ca8bb226e0e3a8240" cid="ST020" type="state" name="Empty Results" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:59:09">
+          <item id="263ce3090f9b4df5bd445e3a550c3710" cid="IS005" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:49:55" visibility="undefined" />
+          <item id="998eabaf6832431ca8bb226e0e3a8240" cid="ST020" type="state" name="Empty Results" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:59:09" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
             </state>
           </item>
-          <item id="826985248c1644fd89413ad432575a93" cid="IS004" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:49:22" />
-          <item id="ea431a433be84813a98e7893d162ad11" cid="ST018" type="state" name="Searching" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:52:46">
+          <item id="826985248c1644fd89413ad432575a93" cid="IS004" type="initial-state" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:49:22" visibility="undefined" />
+          <item id="ea431a433be84813a98e7893d162ad11" cid="ST018" type="state" name="Searching" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:52:46" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
@@ -4820,7 +5024,7 @@
               <trigger ref="96ae1534281f41bba16d0f8961c942cd" />
             </transition>
           </item>
-          <item id="61bb47f02e634cbdbdd84059dae5ee56" cid="ST019" type="state" name="Results shown" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:54:02">
+          <item id="61bb47f02e634cbdbdd84059dae5ee56" cid="ST019" type="state" name="Results shown" owner="349c1242ad8b493f8a86a5c02adeb29e" creator="" creation-date="12/07/2026 23:54:02" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
@@ -4978,7 +5182,7 @@
           </item>
         </layer>
       </diagram>
-      <diagram type="uml-component" id="pe966d8242b2449be81d8f796659afab0_907158046" name="ComponentDiagram4" order-index="5" overview-order-index="3" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-379,-99" zoom="0.6">
+      <diagram type="uml-component" id="pe966d8242b2449be81d8f796659afab0_907158046" name="ComponentDiagram4" order-index="5" overview-order-index="3" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-75,0" zoom="0.6">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -4995,7 +5199,7 @@
           <version />
         </meta>
         <abstract-items>
-          <item id="7a5adffa62d640f18d23b80694c5e8ba" cid="CPT013" type="component" name="Database" owner="b49c9a10179c4059a0bdb09297a2bab8" creator="" creation-date="12/08/2026 00:30:03">
+          <item id="7a5adffa62d640f18d23b80694c5e8ba" cid="CPT013" type="component" name="Database" owner="b49c9a10179c4059a0bdb09297a2bab8" creator="" creation-date="12/08/2026 00:30:03" visibility="undefined">
             <stereotypes>
               <stereotype name="component" />
             </stereotypes>
@@ -5005,7 +5209,7 @@
             <component />
           </item>
           <item id="e64e2a21030045cebcb3276e488c2f85" cid="DEP009" type="dependency" name="Use" creator="" creation-date="12/08/2026 00:34:18" from="7bf598f2a6994ca59bc78fa20068bfef" to="7a5adffa62d640f18d23b80694c5e8ba" visibility="package" />
-          <item id="7bf598f2a6994ca59bc78fa20068bfef" cid="CPT011" type="component" name="SearchService" owner="07cb7d70d1824f3291854367c1411605" creator="" creation-date="12/08/2026 00:28:32">
+          <item id="7bf598f2a6994ca59bc78fa20068bfef" cid="CPT011" type="component" name="SearchService" owner="07cb7d70d1824f3291854367c1411605" creator="" creation-date="12/08/2026 00:28:32" visibility="undefined">
             <stereotypes>
               <stereotype name="component" />
             </stereotypes>
@@ -5015,10 +5219,10 @@
             <component />
           </item>
           <item id="75028b647cac4c22863d5eacc24aba93" cid="ELEM046" type="uml-required-interface-connector" name="search()" creator="" creation-date="12/08/2026 00:31:45" from="a329d931102a41f1844bcb22c269b096" to="27e6cd9f95bb4c488b6408bd64f9352a" />
-          <item id="e4668d63a60940af88fee191f02fdfe9" cid="PKG005" type="package" name="Presentation" creator="" creation-date="12/08/2026 00:26:38">
+          <item id="e4668d63a60940af88fee191f02fdfe9" cid="PKG005" type="package" name="Presentation" creator="" creation-date="12/08/2026 00:26:38" visibility="undefined">
             <owned-items />
           </item>
-          <item id="a329d931102a41f1844bcb22c269b096" cid="CPT010" type="component" name="AppUI" owner="e4668d63a60940af88fee191f02fdfe9" creator="" creation-date="12/08/2026 00:28:18">
+          <item id="a329d931102a41f1844bcb22c269b096" cid="CPT010" type="component" name="AppUI" owner="e4668d63a60940af88fee191f02fdfe9" creator="" creation-date="12/08/2026 00:28:18" visibility="undefined">
             <stereotypes>
               <stereotype name="component" />
             </stereotypes>
@@ -5027,11 +5231,11 @@
             </stereotype-instances>
             <component />
           </item>
-          <item id="b49c9a10179c4059a0bdb09297a2bab8" cid="PKG010" type="package" name="Data" creator="" creation-date="12/08/2026 00:27:45">
+          <item id="b49c9a10179c4059a0bdb09297a2bab8" cid="PKG010" type="package" name="Data" creator="" creation-date="12/08/2026 00:27:45" visibility="undefined">
             <owned-items />
           </item>
           <item id="e6dc0cef6c14488ba5973dbac31f0a07" cid="ELEM050" type="uml-provided-interface-connector" name="ISearch" creator="" creation-date="12/08/2026 00:31:08" from="7bf598f2a6994ca59bc78fa20068bfef" to="440018d4623d49aeb84d25b7657befc5" />
-          <item id="07cb7d70d1824f3291854367c1411605" cid="PKG008" type="package" name="Business logic" creator="" creation-date="12/08/2026 00:27:08">
+          <item id="07cb7d70d1824f3291854367c1411605" cid="PKG008" type="package" name="Business logic" creator="" creation-date="12/08/2026 00:27:08" visibility="undefined">
             <owned-items />
           </item>
         </abstract-items>
@@ -5120,29 +5324,111 @@
           </authors>
           <description />
           <creation-date>12/08/2026 00:39:41</creation-date>
-          <change-date>12/08/2026 00:57:21</change-date>
+          <change-date>12/08/2026 01:07:09</change-date>
           <revision-count>0</revision-count>
           <version />
         </meta>
         <abstract-items>
-          <item id="571a53d42ca0407c830e84cb5d3d7670" cid="C010" type="class" name="SearchService" creator="" creation-date="12/08/2026 00:48:08">
+          <item id="bd1e24821b3945939ed16fc5c0f1e7b1" cid="PROP136" type="property" name="field" owner="bea8793ba8ca40af8b0c99dd232965d7" creator="" creation-date="12/08/2026 01:01:42" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="774da505b1fe4afd86c36692b01e632f" cid="REL045" type="relationship" creator="" creation-date="12/08/2026 01:07:09" from="0d6628fd85d14e0ca1ebb1ab291305dc" to="217d38b30762409cb0a4e349fb0047d3" visibility="package">
+            <owned-items />
+            <relation from="0d6628fd85d14e0ca1ebb1ab291305dc" to="217d38b30762409cb0a4e349fb0047d3" derived="false">
+              <start-role id="umlar-779835d2-ebf5-4924-bff8-da7f15aaddf3" name="" navigability="" association-type="association" visibility="private" property-ref="91172d2d85614e85af6b6f7265500b1d" />
+              <end-role id="umlar-83a720c0-9343-40c6-801b-f8cda18533f4" name="" navigability="" association-type="association" visibility="private" property-ref="674fdcac774840cdb1e254588b74df58" />
+            </relation>
+          </item>
+          <item id="f579b5b6ccf3404e9439a18d5d8c17ab" cid="REL044" type="relationship" creator="" creation-date="12/08/2026 01:07:00" from="0d6628fd85d14e0ca1ebb1ab291305dc" to="70bec04b5f4844798ec602b6efb3a355" visibility="package">
+            <owned-items />
+            <relation from="0d6628fd85d14e0ca1ebb1ab291305dc" to="70bec04b5f4844798ec602b6efb3a355" derived="false">
+              <start-role id="umlar-d442d052-a045-4509-8433-529d8398fa73" name="" navigability="" association-type="association" visibility="private" property-ref="52049ea116414388923f68accd6f60bd" />
+              <end-role id="umlar-72b8ede9-0ec5-4f74-bcb7-cb7adcb26678" name="" navigability="" association-type="association" visibility="private" property-ref="1ccefee1fb3a4f72b49fd8ee3f258006" />
+            </relation>
+          </item>
+          <item id="bdd9357415ef48faab290c0c4f5761af" cid="PROP127" type="property" name="downloadCount" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:54:53" visibility="private">
+            <structural-feature type="Int" type-id="Int" />
+          </item>
+          <item id="ded3ac172dbd462994b6c94712e207bc" cid="DEP010" type="dependency" creator="" creation-date="12/08/2026 01:05:45" from="571a53d42ca0407c830e84cb5d3d7670" to="70bec04b5f4844798ec602b6efb3a355" visibility="package" />
+          <item id="bdb943924b5643d59024ec3da5416181" cid="PROP120" type="property" name="+filter(...)" owner="d21f2012c8724cb7b739c5f46c70d861" creator="" creation-date="12/08/2026 00:47:19" visibility="private">
+            <structural-feature type="List" type-id="List" />
+            <property default-value="&lt;Material&gt;" />
+          </item>
+          <item id="e41a829d8b70451abade76e877f596f8" cid="PROP134" type="property" name="materialid" owner="0d6628fd85d14e0ca1ebb1ab291305dc" creator="" creation-date="12/08/2026 01:00:23" visibility="private">
+            <structural-feature type="UUID" type-id="UUID" />
+          </item>
+          <item id="aa518b791f664e308d2e29a9810f4b9d" cid="PROP124" type="property" name="title" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:53:15" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="714eed90b929449ea0eb94e0af69561d" cid="PROP135" type="property" name="createdAt" owner="0d6628fd85d14e0ca1ebb1ab291305dc" creator="" creation-date="12/08/2026 01:00:43" visibility="private">
+            <structural-feature type="DateTime" type-id="Uml.DateTime" />
+          </item>
+          <item id="93893fc0087f447783f098ccdc8c1d37" cid="PROP131" type="property" name="filters" owner="4ed2f1402bc547cfbb92897dd2d9cec8" creator="" creation-date="12/08/2026 00:58:54" visibility="private">
+            <structural-feature type="list&lt;filter&gt;" type-id="list&lt;filter&gt;" />
+          </item>
+          <item id="2005bbb14cd1451cb031a212f05741c4" cid="PROP119" type="property" name="+search" owner="d21f2012c8724cb7b739c5f46c70d861" creator="" creation-date="12/08/2026 00:46:31" visibility="private">
+            <structural-feature type="List&lt;Material&gt;" type-id="List&lt;Material&gt;" />
+          </item>
+          <item id="7d1899bd1c074c2bb26cbbcf6990a0c5" cid="PROP133" type="property" name="userid" owner="0d6628fd85d14e0ca1ebb1ab291305dc" creator="" creation-date="12/08/2026 01:00:00" visibility="private">
+            <structural-feature type="UUID" type-id="UUID" />
+          </item>
+          <item id="e1dfb2e1cef6499cac3aee0012d664a6" cid="DEP011" type="dependency" creator="" creation-date="12/08/2026 01:06:03" from="571a53d42ca0407c830e84cb5d3d7670" to="4ed2f1402bc547cfbb92897dd2d9cec8" visibility="package" />
+          <item id="217d38b30762409cb0a4e349fb0047d3" cid="C012" type="class" name="User" creator="" creation-date="12/08/2026 00:57:21" visibility="undefined" />
+          <item id="2b257c0619a14ac7a112999d094e45b6" cid="PROP128" type="property" name="averageRating" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:55:15" visibility="private">
+            <structural-feature type="Double" type-id="Double" />
+          </item>
+          <item id="e41892b453e44575848644cf31a005eb" cid="PROP137" type="property" name="value" owner="bea8793ba8ca40af8b0c99dd232965d7" creator="" creation-date="12/08/2026 01:01:50" visibility="private">
+            <structural-feature type="string" type-id="string" />
+          </item>
+          <item id="571a53d42ca0407c830e84cb5d3d7670" cid="C010" type="class" name="SearchService" creator="" creation-date="12/08/2026 00:48:08" visibility="undefined">
             <owned-items />
             <attributes>
               <attribute id="a14404b4591c24823a1dc01e37f13d005290" cid="PROP121" name="+search" creation-date="12/08/2026 00:48:42" property-ref="ad6ac3f1af9349288a911d1618105079" />
               <attribute id="a2543038e144d4dc5bd87ddaa53b2f66f99" cid="PROP122" name="+filter(....)" creation-date="12/08/2026 00:49:11" property-ref="45c374f179c344b6b2897b1ec72795d7" />
             </attributes>
           </item>
-          <item id="ad6ac3f1af9349288a911d1618105079" cid="PROP121" type="property" name="+search" owner="571a53d42ca0407c830e84cb5d3d7670" creator="" creation-date="12/08/2026 00:48:42" visibility="private">
+          <item id="0d6628fd85d14e0ca1ebb1ab291305dc" cid="C014" type="class" name="Bookmark" creator="" creation-date="12/08/2026 00:59:25" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a7eb3988efff94784ba79e62e29c58f1a828" cid="PROP132" name="BookMarkId" creation-date="12/08/2026 00:59:40" property-ref="dd7d24a3dd764b54bc494983f20c3d25" />
+              <attribute id="a65d4eb6519bf4d45a1fefe3b0699ecb5674" cid="PROP133" name="userid" creation-date="12/08/2026 01:00:00" property-ref="7d1899bd1c074c2bb26cbbcf6990a0c5" />
+              <attribute id="aa5678db0a6254f3288d8fb1408cccf81867" cid="PROP134" name="materialid" creation-date="12/08/2026 01:00:23" property-ref="e41a829d8b70451abade76e877f596f8" />
+              <attribute id="a39942bfddc8f4babb3cb4be1570fe032735" cid="PROP135" name="createdAt" creation-date="12/08/2026 01:00:43" property-ref="714eed90b929449ea0eb94e0af69561d" />
+            </attributes>
+          </item>
+          <item id="20040458c680467f9140a54dc9afccf2" cid="PROP126" type="property" name="author" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:54:37" visibility="private">
+            <structural-feature type="string" type-id="string" />
+          </item>
+          <item id="70bec04b5f4844798ec602b6efb3a355" cid="C011" type="class" name="Material" creator="" creation-date="12/08/2026 00:52:35" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="ac150be38b3364a158a29d608dadc1e71835" cid="PROP123" name="materialid" creation-date="12/08/2026 00:52:49" property-ref="d24a9535d19746d3a44d712eeb2eacc6" />
+              <attribute id="afda0c822cdcd4ae89daf1d06709822aa975" cid="PROP124" name="title" creation-date="12/08/2026 00:53:15" property-ref="aa518b791f664e308d2e29a9810f4b9d" />
+              <attribute id="abd85c1c5abc046408c91d3b8f9500c9098" cid="PROP125" name="type" creation-date="12/08/2026 00:53:36" property-ref="845c9e8ebb164ac4a45eb8958aafe4b1" />
+              <attribute id="a9f303327be894f24a39c49e1487a0fcf911" cid="PROP126" name="author" creation-date="12/08/2026 00:54:37" property-ref="20040458c680467f9140a54dc9afccf2" />
+              <attribute id="ae8fc667c8bce4b5c99e3eb9107496f2f143" cid="PROP127" name="downloadCount" creation-date="12/08/2026 00:54:53" property-ref="bdd9357415ef48faab290c0c4f5761af" />
+              <attribute id="acaf32c924c2542369e651d7d653f084176" cid="PROP128" name="averageRating" creation-date="12/08/2026 00:55:15" property-ref="2b257c0619a14ac7a112999d094e45b6" />
+              <attribute id="accf1e4af9fd64291b77fdf26dbed0eaf148" cid="PROP129" name="+getdetails()" creation-date="12/08/2026 00:55:51" property-ref="8e44494ee43b4cb1aa9ab08226de478b" />
+            </attributes>
+          </item>
+          <item id="6d30e3f84f604773a96ec01a8c63d2d6" cid="REA001" type="realization" creator="" creation-date="12/08/2026 01:05:06" from="571a53d42ca0407c830e84cb5d3d7670" to="d21f2012c8724cb7b739c5f46c70d861" visibility="package" />
+          <item id="845c9e8ebb164ac4a45eb8958aafe4b1" cid="PROP125" type="property" name="type" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:53:36" visibility="private">
+            <structural-feature type="MaterialType" type-id="Class:f6be3c2e40ba40229b120169fbde6caf" />
+          </item>
+          <item id="45c374f179c344b6b2897b1ec72795d7" cid="PROP122" type="property" name="+filter(....)" owner="571a53d42ca0407c830e84cb5d3d7670" creator="" creation-date="12/08/2026 00:49:11" visibility="private">
             <structural-feature type="List&lt;Material&gt;" type-id="List_Material" />
           </item>
-          <item id="f6be3c2e40ba40229b120169fbde6caf" cid="E001" type="enumeration" name="MaterialType" creator="" creation-date="12/08/2026 00:42:09">
+          <item id="dc1f5111c9254d10a8c3a68c9bf27003" cid="PROP130" type="property" name="keyword" owner="4ed2f1402bc547cfbb92897dd2d9cec8" creator="" creation-date="12/08/2026 00:58:29" visibility="private">
+            <structural-feature type="string" type-id="string" />
+          </item>
+          <item id="f6be3c2e40ba40229b120169fbde6caf" cid="E001" type="enumeration" name="MaterialType" creator="" creation-date="12/08/2026 00:42:09" visibility="undefined">
             <stereotypes>
               <stereotype name="enumeration" />
             </stereotypes>
             <stereotype-instances>
               <stereotype id="f6be3c2e40ba40229b120169fbde6caf_enumeration_c" type="enumeration" creation-date="12/08/2026 00:42:09" ref="" />
             </stereotype-instances>
-            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
               <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
               <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
               <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
@@ -5171,10 +5457,38 @@
               <enumeration-item id="aae164a5fde2b478eb99aec74950e58df783" cid="ENI004" name="Reseach_Paper" creation-date="12/08/2026 00:44:05" />
             </enumeration-items>
           </item>
+          <item id="dd7d24a3dd764b54bc494983f20c3d25" cid="PROP132" type="property" name="BookMarkId" owner="0d6628fd85d14e0ca1ebb1ab291305dc" creator="" creation-date="12/08/2026 00:59:40" visibility="private">
+            <structural-feature type="UUID" type-id="UUID" />
+          </item>
+          <item id="bea8793ba8ca40af8b0c99dd232965d7" cid="C015" type="class" name="Filter" creator="" creation-date="12/08/2026 01:01:16" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="ac5b2c98e0a6d434d8eb3522db52f223d538" cid="PROP136" name="field" creation-date="12/08/2026 01:01:42" property-ref="bd1e24821b3945939ed16fc5c0f1e7b1" />
+              <attribute id="ac6a677be9d884c0a9e03af4e852a977b625" cid="PROP137" name="value" creation-date="12/08/2026 01:01:50" property-ref="e41892b453e44575848644cf31a005eb" />
+            </attributes>
+          </item>
+          <item id="ad6ac3f1af9349288a911d1618105079" cid="PROP121" type="property" name="+search" owner="571a53d42ca0407c830e84cb5d3d7670" creator="" creation-date="12/08/2026 00:48:42" visibility="private">
+            <structural-feature type="List&lt;Material&gt;" type-id="List_Material" />
+          </item>
+          <item id="4ed2f1402bc547cfbb92897dd2d9cec8" cid="C013" type="class" name="SearchQuery" creator="" creation-date="12/08/2026 00:58:08" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="aa6444ecc6de342989deffd7b3abf715037" cid="PROP130" name="keyword" creation-date="12/08/2026 00:58:29" property-ref="dc1f5111c9254d10a8c3a68c9bf27003" />
+              <attribute id="a543015befe73482e8e0ab873a04bd88e620" cid="PROP131" name="filters" creation-date="12/08/2026 00:58:54" property-ref="93893fc0087f447783f098ccdc8c1d37" />
+            </attributes>
+          </item>
+          <item id="58edd2b477e140e1ac9e4e653957e645" cid="REL043" type="relationship" creator="" creation-date="12/08/2026 01:03:31" from="4ed2f1402bc547cfbb92897dd2d9cec8" to="bea8793ba8ca40af8b0c99dd232965d7" visibility="package">
+            <owned-items />
+            <relation from="4ed2f1402bc547cfbb92897dd2d9cec8" to="bea8793ba8ca40af8b0c99dd232965d7" derived="false">
+              <start-role id="umlar-e4e89774-c6bb-4db3-8d68-88644d534607" name="" navigability="" association-type="composition" visibility="private" property-ref="200c9f7faf5c49ebbf61a98919f21f2b" />
+              <end-role id="umlar-e0d0f10b-281f-4cb0-9648-9c9d7877ce8f" name="" navigability="" association-type="association" visibility="private" property-ref="1b703c8c4f8b40fc8bd4be1092d1e1af" />
+            </relation>
+          </item>
+          <item id="8e44494ee43b4cb1aa9ab08226de478b" cid="PROP129" type="property" name="+getdetails()" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:55:51" visibility="private" />
           <item id="d24a9535d19746d3a44d712eeb2eacc6" cid="PROP123" type="property" name="materialid" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:52:49" visibility="private">
             <structural-feature type="UUId" type-id="UUId" />
           </item>
-          <item id="d21f2012c8724cb7b739c5f46c70d861" cid="I004" type="uml-interface-classifier" name="ISearch" creator="" creation-date="12/08/2026 00:45:43">
+          <item id="d21f2012c8724cb7b739c5f46c70d861" cid="I004" type="uml-interface-classifier" name="ISearch" creator="" creation-date="12/08/2026 00:45:43" visibility="undefined">
             <stereotypes>
               <stereotype name="interface" />
             </stereotypes>
@@ -5186,45 +5500,6 @@
               <attribute id="ae0b855e34af745a1a91d1d962c8c7037888" cid="PROP119" name="+search" creation-date="12/08/2026 00:46:31" property-ref="2005bbb14cd1451cb031a212f05741c4" />
               <attribute id="ae5f97ed6429d455ea64dc1a054523077797" cid="PROP120" name="+filter(...)" creation-date="12/08/2026 00:47:19" property-ref="bdb943924b5643d59024ec3da5416181" />
             </attributes>
-          </item>
-          <item id="2b257c0619a14ac7a112999d094e45b6" cid="PROP128" type="property" name="averageRating" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:55:15" visibility="private">
-            <structural-feature type="Double" type-id="Double" />
-          </item>
-          <item id="2005bbb14cd1451cb031a212f05741c4" cid="PROP119" type="property" name="+search" owner="d21f2012c8724cb7b739c5f46c70d861" creator="" creation-date="12/08/2026 00:46:31" visibility="private">
-            <structural-feature type="List&lt;Material&gt;" type-id="List&lt;Material&gt;" />
-          </item>
-          <item id="45c374f179c344b6b2897b1ec72795d7" cid="PROP122" type="property" name="+filter(....)" owner="571a53d42ca0407c830e84cb5d3d7670" creator="" creation-date="12/08/2026 00:49:11" visibility="private">
-            <structural-feature type="List&lt;Material&gt;" type-id="List_Material" />
-          </item>
-          <item id="217d38b30762409cb0a4e349fb0047d3" cid="C012" type="class" name="Class8" creator="" creation-date="12/08/2026 00:57:21" />
-          <item id="bdb943924b5643d59024ec3da5416181" cid="PROP120" type="property" name="+filter(...)" owner="d21f2012c8724cb7b739c5f46c70d861" creator="" creation-date="12/08/2026 00:47:19" visibility="private">
-            <structural-feature type="List" type-id="List" />
-            <property default-value="&lt;Material&gt;" />
-          </item>
-          <item id="70bec04b5f4844798ec602b6efb3a355" cid="C011" type="class" name="Material" creator="" creation-date="12/08/2026 00:52:35">
-            <owned-items />
-            <attributes>
-              <attribute id="ac150be38b3364a158a29d608dadc1e71835" cid="PROP123" name="materialid" creation-date="12/08/2026 00:52:49" property-ref="d24a9535d19746d3a44d712eeb2eacc6" />
-              <attribute id="afda0c822cdcd4ae89daf1d06709822aa975" cid="PROP124" name="title" creation-date="12/08/2026 00:53:15" property-ref="aa518b791f664e308d2e29a9810f4b9d" />
-              <attribute id="abd85c1c5abc046408c91d3b8f9500c9098" cid="PROP125" name="type" creation-date="12/08/2026 00:53:36" property-ref="845c9e8ebb164ac4a45eb8958aafe4b1" />
-              <attribute id="a9f303327be894f24a39c49e1487a0fcf911" cid="PROP126" name="author" creation-date="12/08/2026 00:54:37" property-ref="20040458c680467f9140a54dc9afccf2" />
-              <attribute id="ae8fc667c8bce4b5c99e3eb9107496f2f143" cid="PROP127" name="downloadCount" creation-date="12/08/2026 00:54:53" property-ref="bdd9357415ef48faab290c0c4f5761af" />
-              <attribute id="acaf32c924c2542369e651d7d653f084176" cid="PROP128" name="averageRating" creation-date="12/08/2026 00:55:15" property-ref="2b257c0619a14ac7a112999d094e45b6" />
-              <attribute id="accf1e4af9fd64291b77fdf26dbed0eaf148" cid="PROP129" name="+getdetails()" creation-date="12/08/2026 00:55:51" property-ref="8e44494ee43b4cb1aa9ab08226de478b" />
-            </attributes>
-          </item>
-          <item id="aa518b791f664e308d2e29a9810f4b9d" cid="PROP124" type="property" name="title" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:53:15" visibility="private">
-            <structural-feature type="String" type-id="Uml.String" />
-          </item>
-          <item id="845c9e8ebb164ac4a45eb8958aafe4b1" cid="PROP125" type="property" name="type" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:53:36" visibility="private">
-            <structural-feature type="MaterialType" type-id="Class:f6be3c2e40ba40229b120169fbde6caf" />
-          </item>
-          <item id="8e44494ee43b4cb1aa9ab08226de478b" cid="PROP129" type="property" name="+getdetails()" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:55:51" visibility="private" />
-          <item id="bdd9357415ef48faab290c0c4f5761af" cid="PROP127" type="property" name="downloadCount" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:54:53" visibility="private">
-            <structural-feature type="Int" type-id="Int" />
-          </item>
-          <item id="20040458c680467f9140a54dc9afccf2" cid="PROP126" type="property" name="author" owner="70bec04b5f4844798ec602b6efb3a355" creator="" creation-date="12/08/2026 00:54:37" visibility="private">
-            <structural-feature type="string" type-id="string" />
           </item>
         </abstract-items>
         <layer id="7414804c233b42c8a2837a23dbaa87ec" name="Default" visible="true" enabled="true" locked="false">
@@ -5242,14 +5517,83 @@
             <class />
           </item>
           <item id="70bec04b5f4844798ec602b6efb3a355" iid="4a78c4aa403b44fb81b6ed76863658f8" show-fields="true" creation-date="12/08/2026 00:52:35" order-index="3" type="entity">
-            <layout ax="862" ay="374" awidth="199" aheight="169" x="862" y="374" width="199" height="169" />
+            <layout ax="771" ay="387" awidth="199" aheight="169" x="771" y="387" width="199" height="169" />
             <classifier />
             <class />
           </item>
           <item id="217d38b30762409cb0a4e349fb0047d3" iid="8a4cf7e35ea547308d3a3df69f9b4ca3" show-fields="true" creation-date="12/08/2026 00:57:21" order-index="4" type="entity">
-            <layout ax="1174" ay="360" awidth="140" aheight="169" x="1174" y="360" width="140" height="160" />
+            <layout ax="1122" ay="441" awidth="140" aheight="22" x="1122" y="441" width="140" height="22" />
             <classifier />
             <class />
+          </item>
+          <item id="4ed2f1402bc547cfbb92897dd2d9cec8" iid="dcb8f3f8c5294fa39adfe6341ea8aa54" show-fields="true" creation-date="12/08/2026 00:58:08" order-index="5" type="entity">
+            <layout ax="442" ay="387" awidth="160" aheight="76" x="442" y="387" width="160" height="76" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0d6628fd85d14e0ca1ebb1ab291305dc" iid="2ac0e8b54b444bf4832733deec99abe0" show-fields="true" creation-date="12/08/2026 00:59:25" order-index="6" type="entity">
+            <layout ax="915" ay="638" awidth="207" aheight="112" x="915" y="638" width="207" height="112" />
+            <classifier />
+            <class />
+          </item>
+          <item id="bea8793ba8ca40af8b0c99dd232965d7" iid="7a222cea709f41f3b1a50bd630851bbe" show-fields="true" creation-date="12/08/2026 01:01:16" order-index="7" type="entity">
+            <layout ax="409" ay="648" awidth="157" aheight="76" x="409" y="648" width="157" height="76" />
+            <classifier />
+            <class />
+          </item>
+          <item id="58edd2b477e140e1ac9e4e653957e645" iid="a6bef66668b74373b7056cf9b51dd80b" creation-date="12/08/2026 01:03:31" order-index="8" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="522" y1="463" x2="520" y2="648" start-border-pos="0.625" end-border-pos="0.1767515923566879" start-local-pos="80" end-local-pos="111" name-position="0,20">
+              <points>
+                <point x="522" y="463" />
+                <point x="520" y="648" />
+              </points>
+            </layout>
+            <relation from="4ed2f1402bc547cfbb92897dd2d9cec8" from-iid="dcb8f3f8c5294fa39adfe6341ea8aa54" to="bea8793ba8ca40af8b0c99dd232965d7" to-iid="7a222cea709f41f3b1a50bd630851bbe" />
+          </item>
+          <item id="6d30e3f84f604773a96ec01a8c63d2d6" iid="8edfadff873e4605b62c85f6cfe5ac35" creation-date="12/08/2026 01:05:06" order-index="9" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="714" y1="232" x2="714" y2="153" start-border-pos="0.125" end-border-pos="0.625" start-local-pos="148" end-local-pos="148" name-position="0,20">
+              <points>
+                <point x="714" y="232" />
+                <point x="714" y="153" />
+              </points>
+            </layout>
+            <relation from="571a53d42ca0407c830e84cb5d3d7670" from-iid="a375e91a2dca435093d9b36dd7ba5062" to="d21f2012c8724cb7b739c5f46c70d861" to-iid="6432c29683e944a09f67b1026a538850" />
+          </item>
+          <item id="ded3ac172dbd462994b6c94712e207bc" iid="cf8b16fd416a48548fb37d1eb82fdc8b" creation-date="12/08/2026 01:05:45" order-index="10" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="784" y1="308" x2="840" y2="387" start-border-pos="0.5658783783783784" end-border-pos="0.08668341708542714" start-local-pos="218" end-local-pos="69" name-position="0,20">
+              <points>
+                <point x="784" y="308" />
+                <point x="840" y="387" />
+              </points>
+            </layout>
+            <relation from="571a53d42ca0407c830e84cb5d3d7670" from-iid="a375e91a2dca435093d9b36dd7ba5062" to="70bec04b5f4844798ec602b6efb3a355" to-iid="4a78c4aa403b44fb81b6ed76863658f8" />
+          </item>
+          <item id="e1dfb2e1cef6499cac3aee0012d664a6" iid="cd1ec3736e574704a1f5f06e342d60ce" creation-date="12/08/2026 01:06:03" order-index="11" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="670" y1="308" x2="544" y2="387" start-border-pos="0.6621621621621622" end-border-pos="0.159375" start-local-pos="104" end-local-pos="102" name-position="0,20">
+              <points>
+                <point x="670" y="308" />
+                <point x="544" y="387" />
+              </points>
+            </layout>
+            <relation from="571a53d42ca0407c830e84cb5d3d7670" from-iid="a375e91a2dca435093d9b36dd7ba5062" to="4ed2f1402bc547cfbb92897dd2d9cec8" to-iid="dcb8f3f8c5294fa39adfe6341ea8aa54" />
+          </item>
+          <item id="f579b5b6ccf3404e9439a18d5d8c17ab" iid="f1d186a540574985a3a0c316650f6a6a" creation-date="12/08/2026 01:07:00" order-index="12" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1018" y1="638" x2="916" y2="556" start-border-pos="0.12439613526570048" end-border-pos="0.5678391959798995" start-local-pos="103" end-local-pos="145" name-position="0,20">
+              <points>
+                <point x="1018" y="638" />
+                <point x="916" y="556" />
+              </points>
+            </layout>
+            <relation from="0d6628fd85d14e0ca1ebb1ab291305dc" from-iid="2ac0e8b54b444bf4832733deec99abe0" to="70bec04b5f4844798ec602b6efb3a355" to-iid="4a78c4aa403b44fb81b6ed76863658f8" />
+          </item>
+          <item id="774da505b1fe4afd86c36692b01e632f" iid="b8f79dbe59d64b0799ff211a5b43c2aa" creation-date="12/08/2026 01:07:09" order-index="13" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1080" y1="638" x2="1168" y2="463" start-border-pos="0.19927536231884058" end-border-pos="0.6678571428571428" start-local-pos="165" end-local-pos="46" name-position="0,20">
+              <points>
+                <point x="1080" y="638" />
+                <point x="1168" y="463" />
+              </points>
+            </layout>
+            <relation from="0d6628fd85d14e0ca1ebb1ab291305dc" from-iid="2ac0e8b54b444bf4832733deec99abe0" to="217d38b30762409cb0a4e349fb0047d3" to-iid="8a4cf7e35ea547308d3a3df69f9b4ca3" />
           </item>
         </layer>
       </diagram>
